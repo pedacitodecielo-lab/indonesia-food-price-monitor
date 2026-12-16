@@ -1,5 +1,5 @@
 check_name,result
-rows,904853
+rows,905408
 duplicate commodity-region-day rows,0
 non-positive prices,0
 daily jumps above 50% (possible entry errors),131
