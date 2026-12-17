@@ -1,723 +1,723 @@
 commodity,region,as_of,price_now,wow,mom,yoy,vol_90d,alert_wow
-Bawang Merah Ukuran Sedang,Aceh,2026-12-16,36400.0,-0.0202,0.0866,-0.2946,0.0146,false
-Bawang Merah Ukuran Sedang,Bali,2026-12-16,34000.0,0.0559,0.124,-0.3561,0.0092,false
-Bawang Merah Ukuran Sedang,Banten,2026-12-16,40650.0,0.0252,0.0291,-0.0886,0.0113,false
-Bawang Merah Ukuran Sedang,Bengkulu,2026-12-16,43750.0,0.0174,0.0294,-0.1053,0.0109,false
-Bawang Merah Ukuran Sedang,DI Yogyakarta,2026-12-16,39500.0,-0.0125,0.0064,-0.1551,0.005,false
-Bawang Merah Ukuran Sedang,DKI Jakarta,2026-12-16,43400.0,0.037,0.1029,-0.1523,0.0161,false
-Bawang Merah Ukuran Sedang,Gorontalo,2026-12-16,47650.0,0.0303,0.1238,-0.2315,0.0201,false
-Bawang Merah Ukuran Sedang,Jambi,2026-12-16,36150.0,0.014,0.0478,-0.1474,0.0162,false
-Bawang Merah Ukuran Sedang,Jawa Barat,2026-12-16,39950.0,0.0296,0.0841,-0.1694,0.0126,false
-Bawang Merah Ukuran Sedang,Jawa Tengah,2026-12-16,35000.0,0.0043,0.059,-0.2893,0.0062,false
-Bawang Merah Ukuran Sedang,Jawa Timur,2026-12-16,35050.0,0.0432,0.1252,-0.3181,0.0074,false
-Bawang Merah Ukuran Sedang,Kalimantan Barat,2026-12-16,44900.0,0.0406,0.0503,-0.0733,0.0158,false
-Bawang Merah Ukuran Sedang,Kalimantan Selatan,2026-12-16,37250.0,0.0597,0.0924,-0.324,0.0091,false
-Bawang Merah Ukuran Sedang,Kalimantan Tengah,2026-12-16,41500.0,0.071,0.0375,-0.2783,0.0148,false
-Bawang Merah Ukuran Sedang,Kalimantan Timur,2026-12-16,40650.0,0.0317,0.0797,-0.2943,0.0221,false
-Bawang Merah Ukuran Sedang,Kalimantan Utara,2026-12-16,45250.0,-0.0088,0.0426,-0.1682,0.0106,false
-Bawang Merah Ukuran Sedang,Kepulauan Bangka Belitung,2026-12-16,42150.0,0.0218,0.0877,-0.2426,0.0139,false
-Bawang Merah Ukuran Sedang,Kepulauan Riau,2026-12-16,47950.0,-0.0154,0.0379,0.0235,0.0265,false
-Bawang Merah Ukuran Sedang,Lampung,2026-12-16,33900.0,0.0463,0.0848,-0.2189,0.0102,false
-Bawang Merah Ukuran Sedang,Maluku,2026-12-16,43750.0,0.0294,0.0938,-0.2553,0.0073,false
-Bawang Merah Ukuran Sedang,Maluku Utara,2026-12-16,57500.0,0.0,0.0,-0.1481,0.0267,false
-Bawang Merah Ukuran Sedang,Nusa Tenggara Barat,2026-12-16,28750.0,0.0213,0.0748,-0.4313,0.0189,false
-Bawang Merah Ukuran Sedang,Nusa Tenggara Timur,2026-12-16,33350.0,0.1117,0.0537,-0.2153,0.0153,true
-Bawang Merah Ukuran Sedang,Papua,2026-12-16,63250.0,0.008,0.0327,-0.0853,0.0063,false
-Bawang Merah Ukuran Sedang,Papua Barat,2026-12-16,56250.0,0.0,0.0714,-0.2105,0.0177,false
-Bawang Merah Ukuran Sedang,Riau,2026-12-16,37050.0,0.0165,0.0496,-0.2329,0.0184,false
-Bawang Merah Ukuran Sedang,Semua Provinsi,2026-12-16,41200.0,0.0262,0.0646,-0.2212,0.004,false
-Bawang Merah Ukuran Sedang,Sulawesi Barat,2026-12-16,38350.0,0.0227,0.0227,-0.2406,0.0085,false
-Bawang Merah Ukuran Sedang,Sulawesi Selatan,2026-12-16,36500.0,0.0355,0.0815,-0.3034,0.0099,false
-Bawang Merah Ukuran Sedang,Sulawesi Tengah,2026-12-16,42750.0,0.0452,0.092,-0.2723,0.0203,false
-Bawang Merah Ukuran Sedang,Sulawesi Tenggara,2026-12-16,43150.0,0.0788,0.0788,-0.2496,0.013,false
-Bawang Merah Ukuran Sedang,Sulawesi Utara,2026-12-16,41900.0,0.0308,0.0475,-0.2794,0.0115,false
-Bawang Merah Ukuran Sedang,Sumatera Barat,2026-12-16,36400.0,0.04,0.043,-0.1415,0.0153,false
-Bawang Merah Ukuran Sedang,Sumatera Selatan,2026-12-16,38250.0,0.0,0.1333,-0.2113,0.0101,false
-Bawang Merah Ukuran Sedang,Sumatera Utara,2026-12-16,38550.0,0.0447,0.0768,-0.2946,0.0088,false
-Bawang Putih Ukuran Sedang,Aceh,2026-12-16,33150.0,-0.0149,-0.0363,-0.15,0.0124,false
-Bawang Putih Ukuran Sedang,Bali,2026-12-16,31200.0,0.0048,-0.0032,-0.0631,0.0038,false
-Bawang Putih Ukuran Sedang,Banten,2026-12-16,34900.0,0.0116,-0.0593,-0.0529,0.0076,false
-Bawang Putih Ukuran Sedang,Bengkulu,2026-12-16,37500.0,0.0,0.0204,-0.1071,0.0053,false
-Bawang Putih Ukuran Sedang,DI Yogyakarta,2026-12-16,42250.0,-0.0231,-0.0231,0.0696,0.0033,false
-Bawang Putih Ukuran Sedang,DKI Jakarta,2026-12-16,43950.0,0.0,0.0,-0.0045,0.0,false
-Bawang Putih Ukuran Sedang,Gorontalo,2026-12-16,38500.0,0.0,-0.0065,-0.0723,0.0092,false
-Bawang Putih Ukuran Sedang,Jambi,2026-12-16,32900.0,0.0,-0.0075,0.0362,0.0031,false
-Bawang Putih Ukuran Sedang,Jawa Barat,2026-12-16,38150.0,0.016,0.0173,-0.023,0.0095,false
-Bawang Putih Ukuran Sedang,Jawa Tengah,2026-12-16,36750.0,-0.0027,0.0027,0.0515,0.0026,false
-Bawang Putih Ukuran Sedang,Jawa Timur,2026-12-16,28000.0,0.0018,-0.0123,-0.0997,0.0073,false
-Bawang Putih Ukuran Sedang,Kalimantan Barat,2026-12-16,36900.0,-0.004,0.0068,0.0758,0.0103,false
-Bawang Putih Ukuran Sedang,Kalimantan Selatan,2026-12-16,35150.0,0.0293,0.0293,-0.0396,0.0069,false
-Bawang Putih Ukuran Sedang,Kalimantan Tengah,2026-12-16,39500.0,0.0,0.0286,0.0395,0.0069,false
-Bawang Putih Ukuran Sedang,Kalimantan Timur,2026-12-16,38750.0,-0.0064,0.0445,-0.0456,0.034,false
-Bawang Putih Ukuran Sedang,Kalimantan Utara,2026-12-16,42250.0,0.0096,0.0267,-0.0287,0.0039,false
-Bawang Putih Ukuran Sedang,Kepulauan Bangka Belitung,2026-12-16,34900.0,0.0,-0.021,-0.0816,0.0104,false
-Bawang Putih Ukuran Sedang,Kepulauan Riau,2026-12-16,30150.0,0.022,0.022,-0.1,0.0223,false
-Bawang Putih Ukuran Sedang,Lampung,2026-12-16,34650.0,0.0,-0.0212,0.0043,0.0049,false
-Bawang Putih Ukuran Sedang,Maluku,2026-12-16,42000.0,0.0145,0.0182,-0.0118,0.0055,false
-Bawang Putih Ukuran Sedang,Maluku Utara,2026-12-16,55000.0,-0.0222,-0.0222,0.0,0.0311,false
-Bawang Putih Ukuran Sedang,Nusa Tenggara Barat,2026-12-16,33150.0,0.0,-0.003,-0.0609,0.0049,false
-Bawang Putih Ukuran Sedang,Nusa Tenggara Timur,2026-12-16,42500.0,0.0303,0.0,-0.0374,0.0078,false
-Bawang Putih Ukuran Sedang,Papua,2026-12-16,54500.0,-0.01,0.0093,0.0065,0.0039,false
-Bawang Putih Ukuran Sedang,Papua Barat,2026-12-16,50000.0,0.0,0.0,-0.0909,0.0069,false
-Bawang Putih Ukuran Sedang,Riau,2026-12-16,32150.0,-0.0198,-0.0417,-0.0982,0.0086,false
-Bawang Putih Ukuran Sedang,Semua Provinsi,2026-12-16,38100.0,-0.0013,-0.0026,-0.0463,0.0042,false
-Bawang Putih Ukuran Sedang,Sulawesi Barat,2026-12-16,38100.0,0.0,-0.0168,-0.0439,0.0021,false
-Bawang Putih Ukuran Sedang,Sulawesi Selatan,2026-12-16,35500.0,-0.0193,-0.0125,-0.0646,0.0109,false
-Bawang Putih Ukuran Sedang,Sulawesi Tengah,2026-12-16,40150.0,0.0,0.0,-0.0207,0.0195,false
-Bawang Putih Ukuran Sedang,Sulawesi Tenggara,2026-12-16,44750.0,0.0,-0.0197,-0.0324,0.0053,false
-Bawang Putih Ukuran Sedang,Sulawesi Utara,2026-12-16,37500.0,0.0,-0.017,-0.1329,0.0077,false
-Bawang Putih Ukuran Sedang,Sumatera Barat,2026-12-16,32250.0,-0.0153,-0.0271,-0.0153,0.0044,false
-Bawang Putih Ukuran Sedang,Sumatera Selatan,2026-12-16,34250.0,0.0,0.0301,-0.1697,0.01,false
-Bawang Putih Ukuran Sedang,Sumatera Utara,2026-12-16,34450.0,-0.0014,0.0162,-0.1788,0.0031,false
-Beras Kualitas Bawah I,Aceh,2026-12-16,15000.0,-0.0066,-0.0099,0.0135,0.0014,false
-Beras Kualitas Bawah I,Bali,2026-12-16,13150.0,0.0,0.0,0.0958,0.0,false
-Beras Kualitas Bawah I,Banten,2026-12-16,15350.0,0.0,0.0,0.1083,0.0,false
-Beras Kualitas Bawah I,Bengkulu,2026-12-16,15850.0,0.0,0.0063,0.1045,0.0009,false
-Beras Kualitas Bawah I,DI Yogyakarta,2026-12-16,13750.0,0.0,0.0,0.0456,0.0,false
-Beras Kualitas Bawah I,DKI Jakarta,2026-12-16,15150.0,0.0066,0.0066,0.0271,0.0009,false
-Beras Kualitas Bawah I,Jambi,2026-12-16,13350.0,0.0,0.0,0.0191,0.0024,false
-Beras Kualitas Bawah I,Jawa Barat,2026-12-16,14750.0,0.0034,0.0034,0.0688,0.001,false
-Beras Kualitas Bawah I,Jawa Tengah,2026-12-16,14500.0,0.0,0.0,0.0432,0.0041,false
-Beras Kualitas Bawah I,Jawa Timur,2026-12-16,14650.0,0.0138,0.0138,0.0812,0.0024,false
-Beras Kualitas Bawah I,Kalimantan Barat,2026-12-16,15650.0,0.0,0.0064,0.0433,0.0028,false
-Beras Kualitas Bawah I,Kalimantan Selatan,2026-12-16,16750.0,0.0,0.0,0.1056,0.0113,false
-Beras Kualitas Bawah I,Kalimantan Tengah,2026-12-16,18750.0,0.0,0.0,0.1261,0.0063,false
-Beras Kualitas Bawah I,Kalimantan Timur,2026-12-16,15750.0,0.0032,-0.0156,-0.0094,0.0247,false
-Beras Kualitas Bawah I,Kalimantan Utara,2026-12-16,16550.0,0.0,0.0,-0.0265,0.0151,false
-Beras Kualitas Bawah I,Kepulauan Bangka Belitung,2026-12-16,12500.0,0.0,-0.004,-0.0079,0.0028,false
-Beras Kualitas Bawah I,Kepulauan Riau,2026-12-16,14100.0,0.0181,0.0181,0.0255,0.0077,false
-Beras Kualitas Bawah I,Lampung,2026-12-16,15850.0,0.0128,0.0359,0.1281,0.0019,false
-Beras Kualitas Bawah I,Maluku,2026-12-16,15900.0,0.0,0.0095,0.0325,0.0021,false
-Beras Kualitas Bawah I,Maluku Utara,2026-12-16,17500.0,0.0,0.0,0.129,0.0239,false
-Beras Kualitas Bawah I,Nusa Tenggara Barat,2026-12-16,14000.0,0.0,0.037,0.0182,0.007,false
-Beras Kualitas Bawah I,Nusa Tenggara Timur,2026-12-16,13000.0,0.0,0.0,-0.0189,0.0,false
-Beras Kualitas Bawah I,Papua,2026-12-16,17850.0,0.0028,0.0028,0.0318,0.0008,false
-Beras Kualitas Bawah I,Papua Barat,2026-12-16,12950.0,0.0,0.0,-0.0443,0.0007,false
-Beras Kualitas Bawah I,Riau,2026-12-16,16900.0,0.0,0.003,0.0974,0.0037,false
-Beras Kualitas Bawah I,Semua Provinsi,2026-12-16,15050.0,0.0,0.0033,0.0451,0.0023,false
-Beras Kualitas Bawah I,Sulawesi Barat,2026-12-16,13800.0,0.0073,0.0073,0.0337,0.0009,false
-Beras Kualitas Bawah I,Sulawesi Selatan,2026-12-16,13500.0,0.0037,0.0037,0.0425,0.003,false
-Beras Kualitas Bawah I,Sulawesi Tengah,2026-12-16,15600.0,0.0,0.0065,0.0722,0.0059,false
-Beras Kualitas Bawah I,Sulawesi Tenggara,2026-12-16,15150.0,0.0,-0.0033,0.0341,0.0016,false
-Beras Kualitas Bawah I,Sulawesi Utara,2026-12-16,14650.0,0.0,0.0,0.0655,0.0014,false
-Beras Kualitas Bawah I,Sumatera Barat,2026-12-16,16850.0,0.003,0.009,0.0,0.0009,false
-Beras Kualitas Bawah I,Sumatera Selatan,2026-12-16,14450.0,0.0,0.0,0.0509,0.0009,false
-Beras Kualitas Bawah I,Sumatera Utara,2026-12-16,13500.0,0.0,0.0037,0.0112,0.001,false
-Beras Kualitas Bawah II,Aceh,2026-12-16,15050.0,-0.0033,0.0,0.0135,0.0018,false
-Beras Kualitas Bawah II,Bali,2026-12-16,16000.0,0.0,0.0323,0.0667,0.004,false
-Beras Kualitas Bawah II,Banten,2026-12-16,14850.0,0.0,0.0,0.1124,0.0,false
-Beras Kualitas Bawah II,Bengkulu,2026-12-16,13250.0,0.0,0.0,-0.134,0.0057,false
-Beras Kualitas Bawah II,DI Yogyakarta,2026-12-16,12400.0,0.0,0.0,0.0206,0.0,false
-Beras Kualitas Bawah II,DKI Jakarta,2026-12-16,14450.0,0.007,0.007,0.0396,0.001,false
-Beras Kualitas Bawah II,Jambi,2026-12-16,12700.0,0.0,0.0201,0.0496,0.0036,false
-Beras Kualitas Bawah II,Jawa Barat,2026-12-16,14200.0,0.0035,0.0035,0.0717,0.0015,false
-Beras Kualitas Bawah II,Jawa Tengah,2026-12-16,14100.0,0.0,0.0,0.0406,0.0017,false
-Beras Kualitas Bawah II,Jawa Timur,2026-12-16,14450.0,0.014,0.014,0.0743,0.0065,false
-Beras Kualitas Bawah II,Kalimantan Barat,2026-12-16,15000.0,0.0,0.0101,0.0345,0.0051,false
-Beras Kualitas Bawah II,Kalimantan Selatan,2026-12-16,17950.0,0.0,-0.0083,0.1361,0.0165,false
-Beras Kualitas Bawah II,Kalimantan Tengah,2026-12-16,15650.0,0.0,0.0,0.033,0.0053,false
-Beras Kualitas Bawah II,Kalimantan Timur,2026-12-16,14900.0,0.0,0.0068,0.0068,0.0047,false
-Beras Kualitas Bawah II,Kalimantan Utara,2026-12-16,16150.0,0.0,0.0,-0.0062,0.0068,false
-Beras Kualitas Bawah II,Kepulauan Bangka Belitung,2026-12-16,15300.0,0.0,0.0,-0.0065,0.0082,false
-Beras Kualitas Bawah II,Kepulauan Riau,2026-12-16,13650.0,0.0149,0.0149,-0.0036,0.006,false
-Beras Kualitas Bawah II,Lampung,2026-12-16,15450.0,0.0032,0.0369,0.1277,0.0026,false
-Beras Kualitas Bawah II,Maluku,2026-12-16,13400.0,-0.0037,0.0037,0.0113,0.0017,false
-Beras Kualitas Bawah II,Maluku Utara,2026-12-16,17500.0,0.0,0.0,0.0,0.005,false
-Beras Kualitas Bawah II,Nusa Tenggara Barat,2026-12-16,12500.0,0.0,0.0,-0.0196,0.0084,false
-Beras Kualitas Bawah II,Nusa Tenggara Timur,2026-12-16,13500.0,0.0,0.0189,0.0189,0.0024,false
-Beras Kualitas Bawah II,Papua,2026-12-16,17450.0,0.0145,-0.0057,0.0087,0.0031,false
-Beras Kualitas Bawah II,Papua Barat,2026-12-16,17350.0,0.0,0.0,0.0547,0.0,false
-Beras Kualitas Bawah II,Riau,2026-12-16,18250.0,0.1406,0.1624,0.3619,0.0439,true
-Beras Kualitas Bawah II,Semua Provinsi,2026-12-16,14950.0,0.0067,0.0101,0.0418,0.0025,false
-Beras Kualitas Bawah II,Sulawesi Barat,2026-12-16,13800.0,0.0073,0.0073,0.0185,0.0009,false
-Beras Kualitas Bawah II,Sulawesi Selatan,2026-12-16,13450.0,0.0,0.0,0.0591,0.0029,false
-Beras Kualitas Bawah II,Sulawesi Tengah,2026-12-16,15800.0,0.0,0.0,0.0748,0.0025,false
-Beras Kualitas Bawah II,Sulawesi Tenggara,2026-12-16,14900.0,0.0,-0.0033,0.0347,0.0015,false
-Beras Kualitas Bawah II,Sulawesi Utara,2026-12-16,13850.0,0.0,-0.0107,0.0375,0.0028,false
-Beras Kualitas Bawah II,Sumatera Barat,2026-12-16,16750.0,0.003,0.006,0.0,0.0006,false
-Beras Kualitas Bawah II,Sumatera Selatan,2026-12-16,15000.0,0.0,0.0,0.0417,0.0043,false
-Beras Kualitas Bawah II,Sumatera Utara,2026-12-16,14150.0,-0.0035,0.0,0.0217,0.0016,false
-Beras Kualitas Medium I,Aceh,2026-12-16,15900.0,0.0,0.0095,0.089,0.0032,false
-Beras Kualitas Medium I,Bali,2026-12-16,15800.0,0.0032,0.0032,0.0429,0.0018,false
-Beras Kualitas Medium I,Banten,2026-12-16,16750.0,0.009,0.0213,0.1279,0.0019,false
-Beras Kualitas Medium I,Bengkulu,2026-12-16,16950.0,0.003,0.018,0.1042,0.002,false
-Beras Kualitas Medium I,DI Yogyakarta,2026-12-16,15400.0,0.0,0.0,0.0336,0.0,false
-Beras Kualitas Medium I,DKI Jakarta,2026-12-16,17150.0,0.0059,0.0059,0.0331,0.0007,false
-Beras Kualitas Medium I,Gorontalo,2026-12-16,16250.0,0.0,0.0,0.0691,0.002,false
-Beras Kualitas Medium I,Jambi,2026-12-16,17750.0,0.0,0.0201,0.0823,0.004,false
-Beras Kualitas Medium I,Jawa Barat,2026-12-16,15850.0,0.0,0.0,0.0497,0.0013,false
-Beras Kualitas Medium I,Jawa Tengah,2026-12-16,16100.0,0.0,0.0,0.0387,0.0014,false
-Beras Kualitas Medium I,Jawa Timur,2026-12-16,15350.0,0.0066,0.0066,0.0623,0.0008,false
-Beras Kualitas Medium I,Kalimantan Barat,2026-12-16,17400.0,0.0,0.0,0.0265,0.0058,false
-Beras Kualitas Medium I,Kalimantan Selatan,2026-12-16,20650.0,0.0,0.0098,0.2747,0.0112,false
-Beras Kualitas Medium I,Kalimantan Tengah,2026-12-16,20200.0,0.0,0.0,0.0831,0.0033,false
-Beras Kualitas Medium I,Kalimantan Timur,2026-12-16,17450.0,0.0029,0.0029,0.0235,0.0129,false
-Beras Kualitas Medium I,Kalimantan Utara,2026-12-16,17300.0,0.0,0.0,-0.0057,0.0064,false
-Beras Kualitas Medium I,Kepulauan Bangka Belitung,2026-12-16,16700.0,0.0,0.0,0.0603,0.0057,false
-Beras Kualitas Medium I,Kepulauan Riau,2026-12-16,15550.0,0.023,0.023,0.0065,0.0076,false
-Beras Kualitas Medium I,Lampung,2026-12-16,16700.0,0.0121,0.0214,0.1284,0.0019,false
-Beras Kualitas Medium I,Maluku,2026-12-16,17500.0,0.0,0.0,0.0145,0.0,false
-Beras Kualitas Medium I,Maluku Utara,2026-12-16,18000.0,0.0,0.0,0.0141,0.0096,false
-Beras Kualitas Medium I,Nusa Tenggara Barat,2026-12-16,14150.0,0.0,0.0,0.0366,0.0079,false
-Beras Kualitas Medium I,Nusa Tenggara Timur,2026-12-16,14900.0,0.0,0.0,0.0102,0.0038,false
-Beras Kualitas Medium I,Papua,2026-12-16,19900.0,0.0076,0.0076,0.0392,0.0016,false
-Beras Kualitas Medium I,Papua Barat,2026-12-16,17850.0,0.0,0.0,0.0113,0.0011,false
-Beras Kualitas Medium I,Riau,2026-12-16,17800.0,0.0028,0.0142,0.0659,0.0031,false
-Beras Kualitas Medium I,Semua Provinsi,2026-12-16,16800.0,0.003,0.006,0.0566,0.002,false
-Beras Kualitas Medium I,Sulawesi Barat,2026-12-16,14850.0,0.0137,0.0137,0.0495,0.003,false
-Beras Kualitas Medium I,Sulawesi Selatan,2026-12-16,15000.0,0.0033,0.0033,0.0274,0.0023,false
-Beras Kualitas Medium I,Sulawesi Tengah,2026-12-16,16000.0,0.0,0.0,0.0561,0.0007,false
-Beras Kualitas Medium I,Sulawesi Tenggara,2026-12-16,16050.0,0.0,0.0,0.0158,0.0017,false
-Beras Kualitas Medium I,Sulawesi Utara,2026-12-16,16700.0,0.0,-0.0118,0.1208,0.0016,false
-Beras Kualitas Medium I,Sumatera Barat,2026-12-16,18850.0,0.008,0.0134,0.0272,0.0014,false
-Beras Kualitas Medium I,Sumatera Selatan,2026-12-16,16650.0,0.0,0.0,0.0639,0.0,false
-Beras Kualitas Medium I,Sumatera Utara,2026-12-16,15600.0,0.0,0.0,0.0263,0.0011,false
-Beras Kualitas Medium II,Aceh,2026-12-16,15200.0,0.0,0.0033,0.0305,0.0058,false
-Beras Kualitas Medium II,Bali,2026-12-16,16200.0,0.0031,0.0031,0.0351,0.0024,false
-Beras Kualitas Medium II,Banten,2026-12-16,16150.0,0.0094,0.0189,0.1254,0.0017,false
-Beras Kualitas Medium II,Bengkulu,2026-12-16,17200.0,0.0118,0.0269,0.0852,0.0023,false
-Beras Kualitas Medium II,DI Yogyakarta,2026-12-16,14500.0,0.0,0.0,0.0247,0.0013,false
-Beras Kualitas Medium II,DKI Jakarta,2026-12-16,16300.0,0.0062,0.0062,0.0449,0.0008,false
-Beras Kualitas Medium II,Jambi,2026-12-16,17000.0,0.0,0.021,0.0794,0.0029,false
-Beras Kualitas Medium II,Jawa Barat,2026-12-16,15250.0,0.0,0.0,0.0554,0.0009,false
-Beras Kualitas Medium II,Jawa Tengah,2026-12-16,15250.0,0.0,0.0033,0.0445,0.0038,false
-Beras Kualitas Medium II,Jawa Timur,2026-12-16,14900.0,0.0102,0.0102,0.0681,0.0021,false
-Beras Kualitas Medium II,Kalimantan Barat,2026-12-16,17100.0,0.0,0.0,0.0118,0.0043,false
-Beras Kualitas Medium II,Kalimantan Selatan,2026-12-16,23350.0,0.0,0.0,0.2622,0.0081,false
-Beras Kualitas Medium II,Kalimantan Tengah,2026-12-16,19200.0,0.0,0.0,0.0549,0.0043,false
-Beras Kualitas Medium II,Kalimantan Timur,2026-12-16,16700.0,0.0,0.0,0.0277,0.0096,false
-Beras Kualitas Medium II,Kalimantan Utara,2026-12-16,18150.0,0.0,0.0,0.0371,0.0067,false
-Beras Kualitas Medium II,Kepulauan Bangka Belitung,2026-12-16,16100.0,0.0126,0.0158,0.0094,0.0031,false
-Beras Kualitas Medium II,Kepulauan Riau,2026-12-16,15650.0,-0.0126,-0.0126,0.0229,0.0034,false
-Beras Kualitas Medium II,Lampung,2026-12-16,16300.0,0.0062,0.0188,0.1203,0.0023,false
-Beras Kualitas Medium II,Maluku,2026-12-16,16850.0,0.006,0.006,0.009,0.0007,false
-Beras Kualitas Medium II,Maluku Utara,2026-12-16,17500.0,0.0,0.0,0.0294,0.008,false
-Beras Kualitas Medium II,Nusa Tenggara Barat,2026-12-16,13000.0,0.0,0.0,0.04,0.005,false
-Beras Kualitas Medium II,Nusa Tenggara Timur,2026-12-16,15250.0,0.0,0.0066,0.0167,0.0015,false
-Beras Kualitas Medium II,Papua,2026-12-16,19450.0,0.0,0.0,0.0291,0.0013,false
-Beras Kualitas Medium II,Papua Barat,2026-12-16,17300.0,0.0,0.0,0.0298,0.0,false
-Beras Kualitas Medium II,Riau,2026-12-16,17900.0,0.0028,0.0229,0.0783,0.0089,false
-Beras Kualitas Medium II,Semua Provinsi,2026-12-16,16600.0,0.003,0.0061,0.0506,0.0015,false
-Beras Kualitas Medium II,Sulawesi Barat,2026-12-16,14700.0,0.0068,0.0068,0.0389,0.0048,false
-Beras Kualitas Medium II,Sulawesi Selatan,2026-12-16,14800.0,0.0068,0.0068,0.0314,0.0027,false
-Beras Kualitas Medium II,Sulawesi Tengah,2026-12-16,16250.0,0.0,0.0,0.0484,0.0117,false
-Beras Kualitas Medium II,Sulawesi Tenggara,2026-12-16,15900.0,0.0032,0.0032,0.0225,0.0013,false
-Beras Kualitas Medium II,Sulawesi Utara,2026-12-16,17000.0,0.0,-0.0058,0.1148,0.0016,false
-Beras Kualitas Medium II,Sumatera Barat,2026-12-16,18600.0,0.0081,0.0081,0.022,0.0016,false
-Beras Kualitas Medium II,Sumatera Selatan,2026-12-16,16900.0,0.0,0.0,0.0464,0.0,false
-Beras Kualitas Medium II,Sumatera Utara,2026-12-16,15900.0,0.0,0.0,0.0095,0.0005,false
-Beras Kualitas Super I,Aceh,2026-12-16,16350.0,0.0,-0.003,0.0381,0.0049,false
-Beras Kualitas Super I,Bali,2026-12-16,16800.0,0.006,0.009,0.0633,0.0015,false
-Beras Kualitas Super I,Banten,2026-12-16,18500.0,-0.0027,0.0082,0.0819,0.0016,false
-Beras Kualitas Super I,Bengkulu,2026-12-16,18450.0,0.0082,0.025,0.1567,0.0014,false
-Beras Kualitas Super I,DI Yogyakarta,2026-12-16,17150.0,0.0148,0.0148,0.0719,0.0018,false
-Beras Kualitas Super I,DKI Jakarta,2026-12-16,21500.0,0.0,0.0,0.0997,0.0009,false
-Beras Kualitas Super I,Gorontalo,2026-12-16,17150.0,0.0,0.0,0.0854,0.0027,false
-Beras Kualitas Super I,Jambi,2026-12-16,18650.0,0.0,0.0027,0.0537,0.0023,false
-Beras Kualitas Super I,Jawa Barat,2026-12-16,17500.0,0.0029,0.0029,0.0574,0.0019,false
-Beras Kualitas Super I,Jawa Tengah,2026-12-16,17650.0,0.0,0.0,0.0475,0.0036,false
-Beras Kualitas Super I,Jawa Timur,2026-12-16,16600.0,0.0091,0.0091,0.0607,0.0014,false
-Beras Kualitas Super I,Kalimantan Barat,2026-12-16,18700.0,0.0,0.0,0.0247,0.0049,false
-Beras Kualitas Super I,Kalimantan Selatan,2026-12-16,19700.0,0.0,0.0,0.0,0.0037,false
-Beras Kualitas Super I,Kalimantan Tengah,2026-12-16,27400.0,0.0,0.0186,0.3366,0.0071,false
-Beras Kualitas Super I,Kalimantan Timur,2026-12-16,18550.0,0.0,0.0334,0.0785,0.02,false
-Beras Kualitas Super I,Kalimantan Utara,2026-12-16,17500.0,0.0,0.0,-0.0223,0.0054,false
-Beras Kualitas Super I,Kepulauan Bangka Belitung,2026-12-16,17350.0,0.0058,0.0029,0.0844,0.0038,false
-Beras Kualitas Super I,Kepulauan Riau,2026-12-16,16750.0,0.006,0.006,-0.0118,0.0107,false
-Beras Kualitas Super I,Lampung,2026-12-16,17200.0,0.0088,0.0238,0.1279,0.0029,false
-Beras Kualitas Super I,Maluku,2026-12-16,18000.0,-0.0526,-0.0526,-0.0217,0.0073,false
-Beras Kualitas Super I,Maluku Utara,2026-12-16,19750.0,0.0,0.0,0.0533,0.0032,false
-Beras Kualitas Super I,Nusa Tenggara Barat,2026-12-16,16150.0,0.0,0.0125,0.059,0.0025,false
-Beras Kualitas Super I,Nusa Tenggara Timur,2026-12-16,17000.0,0.0,0.0429,0.0494,0.0043,false
-Beras Kualitas Super I,Papua,2026-12-16,20950.0,0.0,0.0,0.0554,0.0007,false
-Beras Kualitas Super I,Papua Barat,2026-12-16,19250.0,0.0,0.0132,0.0349,0.0015,false
-Beras Kualitas Super I,Riau,2026-12-16,18800.0,0.0,0.0,0.0474,0.0041,false
-Beras Kualitas Super I,Semua Provinsi,2026-12-16,18100.0,0.0,0.0056,0.0585,0.0019,false
-Beras Kualitas Super I,Sulawesi Barat,2026-12-16,15600.0,0.0032,0.0032,0.0163,0.0007,false
-Beras Kualitas Super I,Sulawesi Selatan,2026-12-16,15600.0,0.0065,0.0065,0.0331,0.0035,false
-Beras Kualitas Super I,Sulawesi Tengah,2026-12-16,17000.0,0.0,0.0,0.0303,0.0028,false
-Beras Kualitas Super I,Sulawesi Tenggara,2026-12-16,16750.0,0.0,0.0,0.009,0.0005,false
-Beras Kualitas Super I,Sulawesi Utara,2026-12-16,17800.0,0.0,-0.0056,0.116,0.002,false
-Beras Kualitas Super I,Sumatera Barat,2026-12-16,19300.0,0.0078,0.0078,0.0185,0.001,false
-Beras Kualitas Super I,Sumatera Selatan,2026-12-16,18000.0,0.0,0.0,0.0778,0.0,false
-Beras Kualitas Super I,Sumatera Utara,2026-12-16,16650.0,0.0,0.006,0.0183,0.001,false
-Beras Kualitas Super II,Aceh,2026-12-16,15950.0,0.0,0.0,0.0493,0.0016,false
-Beras Kualitas Super II,Bali,2026-12-16,16750.0,0.0635,0.0152,0.0841,0.0185,false
-Beras Kualitas Super II,Banten,2026-12-16,17850.0,0.0113,0.0113,0.0985,0.0019,false
-Beras Kualitas Super II,Bengkulu,2026-12-16,18000.0,0.0084,0.0345,0.1146,0.002,false
-Beras Kualitas Super II,DI Yogyakarta,2026-12-16,15750.0,0.0,0.0,0.05,0.0,false
-Beras Kualitas Super II,DKI Jakarta,2026-12-16,17850.0,0.0,0.0,0.02,0.0004,false
-Beras Kualitas Super II,Jambi,2026-12-16,18650.0,0.0081,0.0247,0.0812,0.0034,false
-Beras Kualitas Super II,Jawa Barat,2026-12-16,16500.0,0.0,0.003,0.051,0.0017,false
-Beras Kualitas Super II,Jawa Tengah,2026-12-16,16550.0,0.0,0.0,0.0508,0.0023,false
-Beras Kualitas Super II,Jawa Timur,2026-12-16,16300.0,0.0124,0.0156,0.0654,0.0014,false
-Beras Kualitas Super II,Kalimantan Barat,2026-12-16,18400.0,0.0,0.0,0.0308,0.0042,false
-Beras Kualitas Super II,Kalimantan Selatan,2026-12-16,20050.0,0.0,0.0,0.0,0.005,false
-Beras Kualitas Super II,Kalimantan Tengah,2026-12-16,22900.0,0.0,0.0178,0.2722,0.0054,false
-Beras Kualitas Super II,Kalimantan Timur,2026-12-16,17450.0,0.0,0.0029,0.0673,0.0116,false
-Beras Kualitas Super II,Kalimantan Utara,2026-12-16,17650.0,0.0,0.0,0.0086,0.0043,false
-Beras Kualitas Super II,Kepulauan Bangka Belitung,2026-12-16,17350.0,0.0087,0.0087,0.0776,0.0025,false
-Beras Kualitas Super II,Kepulauan Riau,2026-12-16,16500.0,0.0061,0.0061,0.041,0.0059,false
-Beras Kualitas Super II,Lampung,2026-12-16,17250.0,0.0117,0.0268,0.1311,0.002,false
-Beras Kualitas Super II,Maluku,2026-12-16,20000.0,0.0,0.0025,0.0582,0.0017,false
-Beras Kualitas Super II,Maluku Utara,2026-12-16,18750.0,0.0,0.0,0.0274,0.0033,false
-Beras Kualitas Super II,Nusa Tenggara Barat,2026-12-16,14950.0,0.0,0.0205,0.0755,0.0036,false
-Beras Kualitas Super II,Nusa Tenggara Timur,2026-12-16,16900.0,0.0,0.053,0.0629,0.0047,false
-Beras Kualitas Super II,Papua,2026-12-16,20600.0,-0.0024,0.0098,0.0378,0.0018,false
-Beras Kualitas Super II,Papua Barat,2026-12-16,18750.0,0.0,0.0,0.0504,0.0007,false
-Beras Kualitas Super II,Riau,2026-12-16,18800.0,0.0,0.0217,0.0899,0.0117,false
-Beras Kualitas Super II,Semua Provinsi,2026-12-16,17600.0,0.0028,0.0086,0.0602,0.0019,false
-Beras Kualitas Super II,Sulawesi Barat,2026-12-16,15650.0,0.0032,0.0032,0.0162,0.0007,false
-Beras Kualitas Super II,Sulawesi Selatan,2026-12-16,15450.0,0.0,0.0,0.0334,0.0013,false
-Beras Kualitas Super II,Sulawesi Tengah,2026-12-16,17150.0,0.0,0.0,0.0239,0.0042,false
-Beras Kualitas Super II,Sulawesi Tenggara,2026-12-16,16550.0,0.003,0.003,0.0376,0.0013,false
-Beras Kualitas Super II,Sulawesi Utara,2026-12-16,17450.0,0.0,-0.0085,0.1115,0.0019,false
-Beras Kualitas Super II,Sumatera Barat,2026-12-16,19050.0,0.0079,0.0133,0.0187,0.0012,false
-Beras Kualitas Super II,Sumatera Selatan,2026-12-16,16900.0,0.0,0.0,0.0464,0.0,false
-Beras Kualitas Super II,Sumatera Utara,2026-12-16,16950.0,0.0,0.003,0.0273,0.0009,false
-Cabai Merah Besar,Aceh,2026-12-16,42000.0,0.0,0.0,0.05,0.0,false
-Cabai Merah Besar,Bali,2026-12-16,49400.0,0.3628,0.2273,0.1126,0.0437,true
-Cabai Merah Besar,Banten,2026-12-16,63500.0,0.1111,0.1903,0.0781,0.0197,true
-Cabai Merah Besar,Bengkulu,2026-12-16,85000.0,0.1525,0.193,0.2014,0.0487,true
-Cabai Merah Besar,DI Yogyakarta,2026-12-16,87500.0,0.4,0.75,0.3462,0.0525,true
-Cabai Merah Besar,DKI Jakarta,2026-12-16,75850.0,0.1287,0.2384,0.1041,0.0327,true
-Cabai Merah Besar,Jambi,2026-12-16,91000.0,0.1269,0.4467,0.441,0.0691,true
-Cabai Merah Besar,Jawa Barat,2026-12-16,77550.0,0.2861,0.5356,0.3935,0.0344,true
-Cabai Merah Besar,Jawa Tengah,2026-12-16,66850.0,0.2661,0.4223,0.2177,0.0324,true
-Cabai Merah Besar,Jawa Timur,2026-12-16,60050.0,0.4366,0.6892,0.314,0.0477,true
-Cabai Merah Besar,Kalimantan Barat,2026-12-16,59900.0,-0.0785,-0.1922,0.0153,0.0346,false
-Cabai Merah Besar,Kalimantan Selatan,2026-12-16,70400.0,0.1192,0.03,0.0563,0.033,true
-Cabai Merah Besar,Kalimantan Tengah,2026-12-16,97500.0,0.0467,-0.0066,-0.1088,0.0249,false
-Cabai Merah Besar,Kalimantan Timur,2026-12-16,66650.0,0.0596,-0.0857,0.0596,0.0635,false
-Cabai Merah Besar,Kalimantan Utara,2026-12-16,78350.0,0.0566,-0.1086,0.4079,0.0328,false
-Cabai Merah Besar,Kepulauan Bangka Belitung,2026-12-16,50000.0,0.0,0.0,0.0,,false
-Cabai Merah Besar,Lampung,2026-12-16,88000.0,0.1932,0.3804,0.268,0.0282,true
-Cabai Merah Besar,Maluku,2026-12-16,45000.0,0.0,0.0,0.125,,false
-Cabai Merah Besar,Maluku Utara,2026-12-16,140000.0,0.0769,-0.0667,2.5,0.0372,false
-Cabai Merah Besar,Nusa Tenggara Barat,2026-12-16,55900.0,0.3421,0.4224,0.3091,0.0375,true
-Cabai Merah Besar,Nusa Tenggara Timur,2026-12-16,60400.0,0.1785,0.1785,0.1984,0.0332,true
-Cabai Merah Besar,Papua,2026-12-16,98250.0,-0.0498,-0.0461,0.2612,0.021,false
-Cabai Merah Besar,Papua Barat,2026-12-16,85000.0,0.0,-0.1053,0.3878,0.0538,false
-Cabai Merah Besar,Riau,2026-12-16,89150.0,0.0224,0.1408,0.3779,0.0469,false
-Cabai Merah Besar,Semua Provinsi,2026-12-16,73850.0,0.1181,0.0965,0.2945,0.0169,true
-Cabai Merah Besar,Sulawesi Barat,2026-12-16,50400.0,0.12,-0.1135,0.3567,0.0368,true
-Cabai Merah Besar,Sulawesi Selatan,2026-12-16,44750.0,0.2971,-0.1068,0.3479,0.0546,true
-Cabai Merah Besar,Sulawesi Tengah,2026-12-16,60850.0,0.0108,-0.2726,0.627,0.0601,false
-Cabai Merah Besar,Sulawesi Tenggara,2026-12-16,63750.0,0.1333,0.0625,0.324,0.0358,true
-Cabai Merah Besar,Sulawesi Utara,2026-12-16,30000.0,0.0,0.0,0.0,,false
-Cabai Merah Besar,Sumatera Selatan,2026-12-16,85650.0,0.0413,0.1855,0.1614,0.0438,false
-Cabai Merah Keriting,Aceh,2026-12-16,79650.0,0.0391,0.1362,0.8808,0.0346,false
-Cabai Merah Keriting,Bali,2026-12-16,62200.0,0.2043,0.2125,0.097,0.0242,true
-Cabai Merah Keriting,Banten,2026-12-16,83000.0,0.2143,0.304,0.3915,0.0281,true
-Cabai Merah Keriting,Bengkulu,2026-12-16,92500.0,0.1746,0.1935,0.2107,0.0446,true
-Cabai Merah Keriting,DI Yogyakarta,2026-12-16,85000.0,0.2364,0.453,0.3333,0.058,true
-Cabai Merah Keriting,DKI Jakarta,2026-12-16,103650.0,0.3523,0.4661,0.5322,0.0439,true
-Cabai Merah Keriting,Gorontalo,2026-12-16,112500.0,0.125,-0.0217,1.754,0.038,true
-Cabai Merah Keriting,Jambi,2026-12-16,89400.0,0.1352,0.474,0.4361,0.073,true
-Cabai Merah Keriting,Jawa Barat,2026-12-16,87400.0,0.163,0.2459,0.3446,0.03,true
-Cabai Merah Keriting,Jawa Tengah,2026-12-16,82500.0,0.2595,0.4693,0.3536,0.0373,true
-Cabai Merah Keriting,Jawa Timur,2026-12-16,69450.0,0.1781,0.3551,0.1954,0.0319,true
-Cabai Merah Keriting,Kalimantan Barat,2026-12-16,67350.0,-0.0494,-0.5,-0.0761,0.0686,false
-Cabai Merah Keriting,Kalimantan Selatan,2026-12-16,98350.0,0.0778,0.0977,0.4935,0.0312,false
-Cabai Merah Keriting,Kalimantan Tengah,2026-12-16,108750.0,0.0741,0.1013,0.0417,0.0296,false
-Cabai Merah Keriting,Kalimantan Timur,2026-12-16,87900.0,0.1284,0.0603,0.5064,0.0603,true
-Cabai Merah Keriting,Kalimantan Utara,2026-12-16,92900.0,0.0569,-0.071,0.564,0.0281,false
-Cabai Merah Keriting,Kepulauan Bangka Belitung,2026-12-16,111250.0,0.0944,0.2861,0.3065,0.0523,false
-Cabai Merah Keriting,Kepulauan Riau,2026-12-16,105200.0,0.0868,0.1631,0.2509,0.0328,false
-Cabai Merah Keriting,Lampung,2026-12-16,100750.0,0.3257,0.5804,0.4655,0.0454,true
-Cabai Merah Keriting,Maluku,2026-12-16,114400.0,-0.0366,0.04,0.6948,0.0226,false
-Cabai Merah Keriting,Maluku Utara,2026-12-16,170000.0,0.0,0.0,1.4286,0.0885,false
-Cabai Merah Keriting,Nusa Tenggara Barat,2026-12-16,63900.0,0.123,0.3054,0.2542,0.0284,true
-Cabai Merah Keriting,Nusa Tenggara Timur,2026-12-16,61250.0,0.0889,0.0812,0.225,0.0259,false
-Cabai Merah Keriting,Papua,2026-12-16,116650.0,0.0471,-0.1146,0.6315,0.024,false
-Cabai Merah Keriting,Papua Barat,2026-12-16,81250.0,-0.1558,0.0317,0.1017,0.0513,true
-Cabai Merah Keriting,Riau,2026-12-16,103200.0,0.0034,0.1175,0.102,0.0378,false
-Cabai Merah Keriting,Semua Provinsi,2026-12-16,91000.0,0.0859,0.0833,0.4319,0.0185,false
-Cabai Merah Keriting,Sulawesi Barat,2026-12-16,68350.0,0.0655,-0.1276,0.7869,0.0301,false
-Cabai Merah Keriting,Sulawesi Selatan,2026-12-16,68250.0,0.1717,-0.0521,0.6957,0.04,true
-Cabai Merah Keriting,Sulawesi Tengah,2026-12-16,73150.0,0.0975,-0.23,0.8449,0.0426,false
-Cabai Merah Keriting,Sulawesi Tenggara,2026-12-16,85650.0,0.0,0.0876,0.713,0.0325,false
-Cabai Merah Keriting,Sulawesi Utara,2026-12-16,111250.0,0.023,-0.0326,2.6297,0.0311,false
-Cabai Merah Keriting,Sumatera Barat,2026-12-16,93500.0,0.0314,0.1299,0.1245,0.0253,false
-Cabai Merah Keriting,Sumatera Selatan,2026-12-16,90000.0,0.0539,0.1159,0.0084,0.0422,false
-Cabai Merah Keriting,Sumatera Utara,2026-12-16,73000.0,-0.0168,0.0007,0.2426,0.041,false
-Cabai Rawit Hijau,Aceh,2026-12-16,65400.0,0.0748,-0.0106,0.0315,0.0228,false
-Cabai Rawit Hijau,Bali,2026-12-16,52650.0,-0.0339,0.0174,-0.0954,0.019,false
-Cabai Rawit Hijau,Banten,2026-12-16,48350.0,-0.0262,-0.142,-0.2926,0.0193,false
-Cabai Rawit Hijau,Bengkulu,2026-12-16,63750.0,-0.0192,0.0,0.0963,0.0307,false
-Cabai Rawit Hijau,DI Yogyakarta,2026-12-16,58000.0,-0.0333,0.022,-0.1407,0.0277,false
-Cabai Rawit Hijau,DKI Jakarta,2026-12-16,60300.0,0.029,0.0433,-0.1706,0.0228,false
-Cabai Rawit Hijau,Gorontalo,2026-12-16,35000.0,0.0,0.0,0.0,,false
-Cabai Rawit Hijau,Jambi,2026-12-16,53750.0,-0.0529,-0.0636,-0.2456,0.0448,false
-Cabai Rawit Hijau,Jawa Barat,2026-12-16,50150.0,-0.0215,-0.0687,-0.2396,0.0148,false
-Cabai Rawit Hijau,Jawa Tengah,2026-12-16,52650.0,0.0048,-0.0427,0.1648,0.0129,false
-Cabai Rawit Hijau,Jawa Timur,2026-12-16,42800.0,-0.0104,-0.0531,0.0516,0.021,false
-Cabai Rawit Hijau,Kalimantan Barat,2026-12-16,81500.0,0.0395,-0.1213,0.1234,0.0354,false
-Cabai Rawit Hijau,Kalimantan Selatan,2026-12-16,55000.0,0.0157,0.119,0.4342,0.0462,false
-Cabai Rawit Hijau,Kalimantan Tengah,2026-12-16,73150.0,0.0,-0.0407,0.3609,0.0222,false
-Cabai Rawit Hijau,Kalimantan Timur,2026-12-16,76650.0,0.0275,-0.0267,0.4155,0.0391,false
-Cabai Rawit Hijau,Kalimantan Utara,2026-12-16,79600.0,0.016,-0.0203,-0.1031,0.0394,false
-Cabai Rawit Hijau,Kepulauan Bangka Belitung,2026-12-16,69250.0,-0.0281,0.0014,0.0695,0.0143,false
-Cabai Rawit Hijau,Kepulauan Riau,2026-12-16,73200.0,0.0034,0.0014,-0.1383,0.0218,false
-Cabai Rawit Hijau,Lampung,2026-12-16,55000.0,-0.0542,-0.0638,-0.146,0.0271,false
-Cabai Rawit Hijau,Maluku,2026-12-16,90000.0,0.0,0.0,0.8,0.0497,false
-Cabai Rawit Hijau,Maluku Utara,2026-12-16,160000.0,0.2308,0.0667,0.6842,0.0372,true
-Cabai Rawit Hijau,Nusa Tenggara Barat,2026-12-16,40000.0,0.0914,0.1461,0.1713,0.0224,false
-Cabai Rawit Hijau,Nusa Tenggara Timur,2026-12-16,63750.0,0.1591,0.1591,0.4571,0.0303,true
-Cabai Rawit Hijau,Papua,2026-12-16,84900.0,0.0107,-0.0325,0.4115,0.0217,false
-Cabai Rawit Hijau,Papua Barat,2026-12-16,50000.0,0.0,0.0,0.1111,,false
-Cabai Rawit Hijau,Riau,2026-12-16,65750.0,0.0314,-0.1073,-0.2368,0.0225,false
-Cabai Rawit Hijau,Semua Provinsi,2026-12-16,75400.0,0.0315,0.0107,0.233,0.0106,false
-Cabai Rawit Hijau,Sulawesi Barat,2026-12-16,100000.0,0.194,0.2763,1.4242,0.0298,true
-Cabai Rawit Hijau,Sulawesi Selatan,2026-12-16,56000.0,0.0304,0.1546,0.8574,0.0289,false
-Cabai Rawit Hijau,Sulawesi Tengah,2026-12-16,170650.0,0.0302,0.1052,1.7569,0.0288,false
-Cabai Rawit Hijau,Sulawesi Tenggara,2026-12-16,157500.0,0.125,0.2727,1.3991,0.0333,true
-Cabai Rawit Hijau,Sulawesi Utara,2026-12-16,117500.0,-0.0408,-0.2167,2.0323,0.0589,false
-Cabai Rawit Hijau,Sumatera Barat,2026-12-16,58250.0,-0.0528,-0.1306,-0.1465,0.0285,false
-Cabai Rawit Hijau,Sumatera Selatan,2026-12-16,79650.0,-0.0421,0.1274,0.1379,0.0401,false
-Cabai Rawit Hijau,Sumatera Utara,2026-12-16,58250.0,0.0581,-0.0324,-0.2522,0.0298,false
-Cabai Rawit Merah,Aceh,2026-12-16,45000.0,0.0,0.0,0.0,,false
-Cabai Rawit Merah,Bali,2026-12-16,77000.0,0.0267,0.1855,0.0098,0.0394,false
-Cabai Rawit Merah,Banten,2026-12-16,82750.0,0.0073,0.1085,-0.0078,0.023,false
-Cabai Rawit Merah,Bengkulu,2026-12-16,77000.0,-0.0065,-0.0065,0.4995,0.0231,false
-Cabai Rawit Merah,DI Yogyakarta,2026-12-16,78750.0,0.05,0.1887,0.0642,0.0233,false
-Cabai Rawit Merah,DKI Jakarta,2026-12-16,91150.0,-0.0173,0.1634,-0.1015,0.0309,false
-Cabai Rawit Merah,Gorontalo,2026-12-16,167500.0,0.0551,0.16,1.7917,0.0381,false
-Cabai Rawit Merah,Jambi,2026-12-16,76900.0,-0.0818,-0.0593,-0.1058,0.0516,false
-Cabai Rawit Merah,Jawa Barat,2026-12-16,87750.0,0.0688,0.1755,-0.0034,0.0168,false
-Cabai Rawit Merah,Jawa Tengah,2026-12-16,77400.0,0.0327,0.1552,0.0803,0.0258,false
-Cabai Rawit Merah,Jawa Timur,2026-12-16,70950.0,-0.0373,0.1077,0.0558,0.0368,false
-Cabai Rawit Merah,Kalimantan Barat,2026-12-16,92350.0,0.0216,-0.1192,0.1073,0.0305,false
-Cabai Rawit Merah,Kalimantan Selatan,2026-12-16,113750.0,-0.147,0.1006,0.4997,0.0446,true
-Cabai Rawit Merah,Kalimantan Tengah,2026-12-16,120000.0,0.0213,0.1294,0.1634,0.0235,false
-Cabai Rawit Merah,Kalimantan Timur,2026-12-16,98350.0,0.1032,0.091,0.3881,0.0333,true
-Cabai Rawit Merah,Kalimantan Utara,2026-12-16,130850.0,0.1019,0.1852,0.4954,0.032,true
-Cabai Rawit Merah,Kepulauan Bangka Belitung,2026-12-16,103150.0,-0.0351,0.159,0.0015,0.0354,false
-Cabai Rawit Merah,Kepulauan Riau,2026-12-16,80850.0,0.0948,-0.0392,,0.0279,false
-Cabai Rawit Merah,Lampung,2026-12-16,76250.0,0.0235,0.1509,0.0424,0.0165,false
-Cabai Rawit Merah,Maluku,2026-12-16,143750.0,-0.0873,0.0268,0.2105,0.0488,false
-Cabai Rawit Merah,Maluku Utara,2026-12-16,190000.0,0.0,-0.05,1.0,0.0598,false
-Cabai Rawit Merah,Nusa Tenggara Barat,2026-12-16,68000.0,0.0311,0.2308,0.0559,0.0313,false
-Cabai Rawit Merah,Nusa Tenggara Timur,2026-12-16,115000.0,0.4154,0.8153,1.1926,0.0487,true
-Cabai Rawit Merah,Papua,2026-12-16,152000.0,0.0323,-0.0098,0.434,0.0212,false
-Cabai Rawit Merah,Papua Barat,2026-12-16,115000.0,-0.1481,-0.0417,-0.1712,0.0734,true
-Cabai Rawit Merah,Riau,2026-12-16,72500.0,-0.0196,-0.0467,-0.1302,0.0238,false
-Cabai Rawit Merah,Semua Provinsi,2026-12-16,107550.0,0.0282,0.1111,0.3571,0.0159,false
-Cabai Rawit Merah,Sulawesi Barat,2026-12-16,120850.0,0.1113,0.3302,1.5658,0.0286,true
-Cabai Rawit Merah,Sulawesi Selatan,2026-12-16,127000.0,0.1925,0.4514,1.2578,0.0401,true
-Cabai Rawit Merah,Sulawesi Tengah,2026-12-16,172500.0,0.0952,0.1597,1.7316,0.032,false
-Cabai Rawit Merah,Sulawesi Tenggara,2026-12-16,170000.0,0.0543,0.2143,1.5185,0.0334,false
-Cabai Rawit Merah,Sulawesi Utara,2026-12-16,148750.0,0.0085,0.0721,1.6972,0.097,false
-Cabai Rawit Merah,Sumatera Selatan,2026-12-16,83250.0,0.0246,0.0122,0.0091,0.0314,false
-Cabai Rawit Merah,Sumatera Utara,2026-12-16,59750.0,0.1137,0.1189,-0.1483,0.0617,true
-Daging Ayam Ras Segar,Aceh,2026-12-16,34400.0,-0.0015,0.0568,-0.1346,0.0138,false
-Daging Ayam Ras Segar,Bali,2026-12-16,42800.0,0.0376,0.0568,0.0313,0.0071,false
-Daging Ayam Ras Segar,Banten,2026-12-16,41850.0,0.0436,0.0828,-0.0324,0.0107,false
-Daging Ayam Ras Segar,Bengkulu,2026-12-16,37750.0,0.0709,0.1269,-0.0904,0.0169,false
-Daging Ayam Ras Segar,DI Yogyakarta,2026-12-16,40500.0,0.0519,0.08,0.0253,0.019,false
-Daging Ayam Ras Segar,DKI Jakarta,2026-12-16,39850.0,0.0127,0.0257,-0.1085,0.008,false
-Daging Ayam Ras Segar,Gorontalo,2026-12-16,37150.0,0.0305,0.0377,-0.0159,0.0224,false
-Daging Ayam Ras Segar,Jambi,2026-12-16,38750.0,0.0516,0.1499,-0.0026,0.0151,false
-Daging Ayam Ras Segar,Jawa Barat,2026-12-16,39950.0,0.0283,0.0856,-0.0315,0.0094,false
-Daging Ayam Ras Segar,Jawa Tengah,2026-12-16,39850.0,0.0244,0.0799,0.0076,0.0114,false
-Daging Ayam Ras Segar,Jawa Timur,2026-12-16,38750.0,0.0347,0.0854,0.0131,0.0171,false
-Daging Ayam Ras Segar,Kalimantan Barat,2026-12-16,36650.0,0.0138,0.0069,0.0281,0.0133,false
-Daging Ayam Ras Segar,Kalimantan Selatan,2026-12-16,46000.0,0.0143,0.0636,0.0862,0.0107,false
-Daging Ayam Ras Segar,Kalimantan Tengah,2026-12-16,43250.0,0.0261,0.119,0.1118,0.0164,false
-Daging Ayam Ras Segar,Kalimantan Timur,2026-12-16,40050.0,0.0217,0.0766,0.0723,0.0382,false
-Daging Ayam Ras Segar,Kalimantan Utara,2026-12-16,49650.0,0.0153,0.07,0.0972,0.0093,false
-Daging Ayam Ras Segar,Kepulauan Bangka Belitung,2026-12-16,43900.0,0.0057,0.0934,0.0604,0.0196,false
-Daging Ayam Ras Segar,Kepulauan Riau,2026-12-16,43700.0,0.027,0.0417,-0.0256,0.0153,false
-Daging Ayam Ras Segar,Lampung,2026-12-16,37000.0,0.0249,0.0835,0.035,0.0115,false
-Daging Ayam Ras Segar,Maluku,2026-12-16,48550.0,0.0,0.0052,0.0935,0.0062,false
-Daging Ayam Ras Segar,Maluku Utara,2026-12-16,45000.0,0.0,0.0,-0.0055,0.0025,false
-Daging Ayam Ras Segar,Nusa Tenggara Barat,2026-12-16,40000.0,0.061,0.0724,-0.0588,0.0124,false
-Daging Ayam Ras Segar,Nusa Tenggara Timur,2026-12-16,46600.0,0.0065,-0.0586,-0.068,0.021,false
-Daging Ayam Ras Segar,Papua,2026-12-16,50450.0,0.001,-0.0175,0.0791,0.0027,false
-Daging Ayam Ras Segar,Papua Barat,2026-12-16,47850.0,-0.001,-0.0284,-0.2251,0.0276,false
-Daging Ayam Ras Segar,Riau,2026-12-16,30550.0,0.0498,0.1089,-0.1054,0.0176,false
-Daging Ayam Ras Segar,Semua Provinsi,2026-12-16,40450.0,0.0228,0.0452,-0.0276,0.0047,false
-Daging Ayam Ras Segar,Sulawesi Barat,2026-12-16,29600.0,0.0034,-0.0588,-0.0295,0.0074,false
-Daging Ayam Ras Segar,Sulawesi Selatan,2026-12-16,28800.0,0.0267,0.0105,-0.1504,0.0124,false
-Daging Ayam Ras Segar,Sulawesi Tengah,2026-12-16,33050.0,0.0232,-0.0178,-0.1291,0.0177,false
-Daging Ayam Ras Segar,Sulawesi Tenggara,2026-12-16,35450.0,0.0187,0.0598,-0.078,0.0196,false
-Daging Ayam Ras Segar,Sulawesi Utara,2026-12-16,40400.0,0.0062,-0.0025,-0.1052,0.0069,false
-Daging Ayam Ras Segar,Sumatera Barat,2026-12-16,50200.0,0.0276,0.0447,-0.0374,0.0067,false
-Daging Ayam Ras Segar,Sumatera Selatan,2026-12-16,35400.0,0.0114,0.0442,-0.0865,0.0214,false
-Daging Ayam Ras Segar,Sumatera Utara,2026-12-16,41800.0,0.0398,0.0582,-0.0742,0.0089,false
-Daging Sapi Kualitas 1,Aceh,2026-12-16,170000.0,0.0,0.0,0.1086,0.0659,false
-Daging Sapi Kualitas 1,Bali,2026-12-16,149500.0,0.0,0.0278,0.0679,0.0035,false
-Daging Sapi Kualitas 1,Banten,2026-12-16,151650.0,0.0,0.0,0.1029,0.0019,false
-Daging Sapi Kualitas 1,Bengkulu,2026-12-16,160000.0,0.0,0.0,0.1743,0.0,false
-Daging Sapi Kualitas 1,DI Yogyakarta,2026-12-16,163750.0,0.0077,0.0077,0.1293,0.001,false
-Daging Sapi Kualitas 1,DKI Jakarta,2026-12-16,155950.0,0.0,0.0,0.101,0.0013,false
-Daging Sapi Kualitas 1,Gorontalo,2026-12-16,151250.0,-0.0082,0.0083,0.1,0.0085,false
-Daging Sapi Kualitas 1,Jambi,2026-12-16,156250.0,0.0,0.0,0.1364,0.001,false
-Daging Sapi Kualitas 1,Jawa Barat,2026-12-16,157650.0,0.0,0.0,0.0998,0.0033,false
-Daging Sapi Kualitas 1,Jawa Tengah,2026-12-16,152200.0,0.0007,0.0007,0.1469,0.0016,false
-Daging Sapi Kualitas 1,Jawa Timur,2026-12-16,148850.0,0.0071,0.0126,0.1472,0.003,false
-Daging Sapi Kualitas 1,Kalimantan Barat,2026-12-16,161250.0,0.0,0.0025,0.0238,0.0009,false
-Daging Sapi Kualitas 1,Kalimantan Selatan,2026-12-16,172900.0,0.0,0.0,0.0375,0.0029,false
-Daging Sapi Kualitas 1,Kalimantan Tengah,2026-12-16,160000.0,0.0,0.0,0.0159,0.0028,false
-Daging Sapi Kualitas 1,Kalimantan Timur,2026-12-16,167900.0,0.0,0.0,0.0387,0.0059,false
-Daging Sapi Kualitas 1,Kalimantan Utara,2026-12-16,159150.0,0.0,0.0,0.061,0.0289,false
-Daging Sapi Kualitas 1,Kepulauan Bangka Belitung,2026-12-16,160000.0,0.0,0.0,0.1276,0.0118,false
-Daging Sapi Kualitas 1,Kepulauan Riau,2026-12-16,130650.0,0.0,0.0,0.1058,0.0088,false
-Daging Sapi Kualitas 1,Lampung,2026-12-16,144400.0,0.0,0.0,0.1002,0.0,false
-Daging Sapi Kualitas 1,Maluku,2026-12-16,151250.0,0.0,0.0614,0.0708,0.0126,false
-Daging Sapi Kualitas 1,Maluku Utara,2026-12-16,150000.0,0.0,0.0,0.0345,0.0,false
-Daging Sapi Kualitas 1,Nusa Tenggara Barat,2026-12-16,136250.0,0.0,0.0,0.0792,0.0013,false
-Daging Sapi Kualitas 1,Nusa Tenggara Timur,2026-12-16,123350.0,0.014,0.014,0.0422,0.0017,false
-Daging Sapi Kualitas 1,Papua,2026-12-16,163650.0,0.0,0.0046,0.0381,0.0009,false
-Daging Sapi Kualitas 1,Papua Barat,2026-12-16,175000.0,0.0,0.0294,0.1667,0.0037,false
-Daging Sapi Kualitas 1,Riau,2026-12-16,151650.0,0.0,0.0,0.0672,0.0059,false
-Daging Sapi Kualitas 1,Semua Provinsi,2026-12-16,153350.0,0.0007,0.0056,0.0857,0.0028,false
-Daging Sapi Kualitas 1,Sulawesi Barat,2026-12-16,141650.0,0.0,0.0,0.1036,0.0015,false
-Daging Sapi Kualitas 1,Sulawesi Selatan,2026-12-16,139250.0,0.0,0.0146,0.0922,0.0026,false
-Daging Sapi Kualitas 1,Sulawesi Tengah,2026-12-16,149400.0,0.0,0.0,0.0393,0.018,false
-Daging Sapi Kualitas 1,Sulawesi Tenggara,2026-12-16,141900.0,0.0,0.0046,0.0227,0.0017,false
-Daging Sapi Kualitas 1,Sulawesi Utara,2026-12-16,155000.0,0.0,0.0,0.1273,0.001,false
-Daging Sapi Kualitas 1,Sumatera Barat,2026-12-16,160000.0,0.0,0.0,0.0847,0.0,false
-Daging Sapi Kualitas 1,Sumatera Selatan,2026-12-16,151250.0,0.0,0.0083,0.0614,0.0015,false
-Daging Sapi Kualitas 1,Sumatera Utara,2026-12-16,150650.0,0.0,-0.002,0.1065,0.0019,false
-Daging Sapi Kualitas 2,Aceh,2026-12-16,135000.0,0.0,0.0,0.125,0.0095,false
-Daging Sapi Kualitas 2,Bali,2026-12-16,136950.0,0.0,0.0278,0.0559,0.0035,false
-Daging Sapi Kualitas 2,Banten,2026-12-16,145000.0,0.0,0.0,0.1048,0.0014,false
-Daging Sapi Kualitas 2,Bengkulu,2026-12-16,150000.0,0.0,0.0,0.1058,0.0,false
-Daging Sapi Kualitas 2,DI Yogyakarta,2026-12-16,157500.0,0.008,0.008,0.1455,0.001,false
-Daging Sapi Kualitas 2,DKI Jakarta,2026-12-16,146800.0,0.0,0.0,0.1009,0.0007,false
-Daging Sapi Kualitas 2,Gorontalo,2026-12-16,150000.0,0.0,0.0,0.1111,0.0124,false
-Daging Sapi Kualitas 2,Jawa Barat,2026-12-16,148450.0,0.0,0.0,0.1041,0.0031,false
-Daging Sapi Kualitas 2,Jawa Tengah,2026-12-16,144150.0,0.0,0.0,0.172,0.002,false
-Daging Sapi Kualitas 2,Jawa Timur,2026-12-16,136500.0,0.0096,0.0179,0.1612,0.002,false
-Daging Sapi Kualitas 2,Kalimantan Barat,2026-12-16,147900.0,0.0,0.0027,0.0441,0.0074,false
-Daging Sapi Kualitas 2,Kalimantan Selatan,2026-12-16,166250.0,0.0,0.0,0.0446,0.0021,false
-Daging Sapi Kualitas 2,Kalimantan Tengah,2026-12-16,155650.0,0.0,0.0,0.0163,0.0222,false
-Daging Sapi Kualitas 2,Kalimantan Timur,2026-12-16,165000.0,0.0,0.0,0.0476,0.0105,false
-Daging Sapi Kualitas 2,Kalimantan Utara,2026-12-16,134400.0,-0.0033,0.0049,-0.0225,0.0583,false
-Daging Sapi Kualitas 2,Kepulauan Bangka Belitung,2026-12-16,139400.0,0.0,0.0,0.1042,0.0148,false
-Daging Sapi Kualitas 2,Kepulauan Riau,2026-12-16,125000.0,0.0,0.0,0.1364,0.0057,false
-Daging Sapi Kualitas 2,Lampung,2026-12-16,137500.0,0.0,0.0,0.0784,0.0,false
-Daging Sapi Kualitas 2,Maluku,2026-12-16,151250.0,0.0,0.0614,0.0708,0.0126,false
-Daging Sapi Kualitas 2,Nusa Tenggara Barat,2026-12-16,127500.0,0.0047,0.0047,0.1145,0.0053,false
-Daging Sapi Kualitas 2,Nusa Tenggara Timur,2026-12-16,121650.0,0.0279,0.0279,0.0578,0.0035,false
-Daging Sapi Kualitas 2,Papua,2026-12-16,156400.0,0.0016,0.0048,0.033,0.0009,false
-Daging Sapi Kualitas 2,Papua Barat,2026-12-16,170000.0,0.0,0.0303,0.1724,0.0038,false
-Daging Sapi Kualitas 2,Riau,2026-12-16,118350.0,0.0,0.0038,0.0759,0.0274,false
-Daging Sapi Kualitas 2,Semua Provinsi,2026-12-16,144400.0,0.0014,0.0063,0.0845,0.003,false
-Daging Sapi Kualitas 2,Sulawesi Barat,2026-12-16,140000.0,0.0,0.0,0.098,0.0023,false
-Daging Sapi Kualitas 2,Sulawesi Selatan,2026-12-16,139250.0,0.0,0.0146,0.0922,0.0026,false
-Daging Sapi Kualitas 2,Sulawesi Tengah,2026-12-16,149400.0,0.0,0.0,0.0393,0.0178,false
-Daging Sapi Kualitas 2,Sulawesi Tenggara,2026-12-16,136250.0,0.0,0.0,0.0093,0.0035,false
-Daging Sapi Kualitas 2,Sulawesi Utara,2026-12-16,155000.0,0.0,0.0,0.1322,0.001,false
-Daging Sapi Kualitas 2,Sumatera Barat,2026-12-16,156250.0,0.0,0.0,0.0776,0.0,false
-Daging Sapi Kualitas 2,Sumatera Selatan,2026-12-16,143750.0,0.0,-0.0086,0.0455,0.0022,false
-Daging Sapi Kualitas 2,Sumatera Utara,2026-12-16,133750.0,0.0,0.0,0.1054,0.0036,false
-Gula Pasir Kualitas Premium,Aceh,2026-12-16,20900.0,-0.0048,-0.0048,0.0245,0.0033,false
-Gula Pasir Kualitas Premium,Bali,2026-12-16,20150.0,0.0,0.0,0.0661,0.0047,false
-Gula Pasir Kualitas Premium,Banten,2026-12-16,20000.0,0.0,0.0,0.0526,0.0039,false
-Gula Pasir Kualitas Premium,Bengkulu,2026-12-16,20500.0,0.0,0.0,0.0847,0.0027,false
-Gula Pasir Kualitas Premium,DI Yogyakarta,2026-12-16,18900.0,0.0,0.0,0.0356,0.001,false
-Gula Pasir Kualitas Premium,DKI Jakarta,2026-12-16,20550.0,0.0,0.0,0.0593,0.0009,false
-Gula Pasir Kualitas Premium,Gorontalo,2026-12-16,21000.0,0.0,-0.0118,0.05,0.0232,false
-Gula Pasir Kualitas Premium,Jambi,2026-12-16,19750.0,0.0,-0.005,0.0618,0.0027,false
-Gula Pasir Kualitas Premium,Jawa Barat,2026-12-16,19950.0,0.005,0.0101,0.0472,0.0018,false
-Gula Pasir Kualitas Premium,Jawa Tengah,2026-12-16,20050.0,0.0075,0.0282,0.0665,0.0021,false
-Gula Pasir Kualitas Premium,Jawa Timur,2026-12-16,19050.0,0.0,0.0053,0.0642,0.0017,false
-Gula Pasir Kualitas Premium,Kalimantan Barat,2026-12-16,21100.0,0.0,0.0,0.055,0.0063,false
-Gula Pasir Kualitas Premium,Kalimantan Selatan,2026-12-16,20350.0,0.0,0.0099,0.0175,0.002,false
-Gula Pasir Kualitas Premium,Kalimantan Tengah,2026-12-16,23400.0,0.0,-0.0311,0.0541,0.0065,false
-Gula Pasir Kualitas Premium,Kalimantan Timur,2026-12-16,21450.0,0.0094,0.0337,0.0916,0.0149,false
-Gula Pasir Kualitas Premium,Kalimantan Utara,2026-12-16,19600.0,0.0,0.0,0.0103,0.0097,false
-Gula Pasir Kualitas Premium,Kepulauan Bangka Belitung,2026-12-16,19900.0,0.0,0.0127,0.0613,0.0053,false
-Gula Pasir Kualitas Premium,Kepulauan Riau,2026-12-16,19100.0,-0.0026,-0.0026,0.0,0.0004,false
-Gula Pasir Kualitas Premium,Lampung,2026-12-16,19850.0,0.0051,0.0102,0.0643,0.0018,false
-Gula Pasir Kualitas Premium,Maluku,2026-12-16,23250.0,0.0043,0.0043,0.0043,0.0015,false
-Gula Pasir Kualitas Premium,Maluku Utara,2026-12-16,22000.0,0.0,0.0,0.1579,0.0233,false
-Gula Pasir Kualitas Premium,Nusa Tenggara Barat,2026-12-16,19150.0,0.0,0.0,0.0159,0.001,false
-Gula Pasir Kualitas Premium,Nusa Tenggara Timur,2026-12-16,20750.0,0.0048,0.0247,0.0427,0.0019,false
-Gula Pasir Kualitas Premium,Papua,2026-12-16,26750.0,0.0,0.0019,0.0133,0.0011,false
-Gula Pasir Kualitas Premium,Papua Barat,2026-12-16,23250.0,0.0109,0.0109,0.0449,0.0033,false
-Gula Pasir Kualitas Premium,Riau,2026-12-16,18300.0,-0.0027,-0.0027,0.0281,0.0012,false
-Gula Pasir Kualitas Premium,Semua Provinsi,2026-12-16,20750.0,0.0,0.0024,0.048,0.0022,false
-Gula Pasir Kualitas Premium,Sulawesi Barat,2026-12-16,23000.0,0.0,0.0,0.0698,0.0,false
-Gula Pasir Kualitas Premium,Sulawesi Selatan,2026-12-16,21000.0,0.0145,0.0474,0.2317,0.0113,false
-Gula Pasir Kualitas Premium,Sulawesi Tengah,2026-12-16,21650.0,0.0,0.0,-0.0114,0.0341,false
-Gula Pasir Kualitas Premium,Sulawesi Tenggara,2026-12-16,23750.0,0.0,0.0,0.0626,0.003,false
-Gula Pasir Kualitas Premium,Sulawesi Utara,2026-12-16,17500.0,0.0,0.0,0.0,0.0,false
-Gula Pasir Kualitas Premium,Sumatera Barat,2026-12-16,19900.0,0.0,-0.005,0.0501,0.0023,false
-Gula Pasir Kualitas Premium,Sumatera Selatan,2026-12-16,19400.0,0.0,0.0,0.043,0.0036,false
-Gula Pasir Kualitas Premium,Sumatera Utara,2026-12-16,20900.0,0.0,0.0048,0.0245,0.0031,false
-Gula Pasir Lokal,Aceh,2026-12-16,19850.0,0.0,0.0,0.0643,0.0025,false
-Gula Pasir Lokal,Bali,2026-12-16,18950.0,0.008,0.008,0.086,0.0028,false
-Gula Pasir Lokal,Banten,2026-12-16,19000.0,-0.0052,-0.0052,0.0354,0.0042,false
-Gula Pasir Lokal,Bengkulu,2026-12-16,19250.0,0.0,0.0,0.1063,0.0016,false
-Gula Pasir Lokal,DI Yogyakarta,2026-12-16,19150.0,0.0,0.0079,0.1265,0.0031,false
-Gula Pasir Lokal,DKI Jakarta,2026-12-16,19700.0,0.0,0.0,0.0535,0.001,false
-Gula Pasir Lokal,Gorontalo,2026-12-16,21250.0,-0.0116,-0.0162,0.1126,0.0041,false
-Gula Pasir Lokal,Jambi,2026-12-16,19500.0,0.0,-0.0051,0.0986,0.0034,false
-Gula Pasir Lokal,Jawa Barat,2026-12-16,19500.0,0.0078,0.0104,0.1017,0.0021,false
-Gula Pasir Lokal,Jawa Tengah,2026-12-16,18900.0,0.0053,0.0189,0.1183,0.0016,false
-Gula Pasir Lokal,Jawa Timur,2026-12-16,18400.0,0.0055,0.0138,0.1288,0.002,false
-Gula Pasir Lokal,Kalimantan Barat,2026-12-16,19900.0,0.0102,0.0127,0.1275,0.0034,false
-Gula Pasir Lokal,Kalimantan Selatan,2026-12-16,20150.0,0.0126,0.0254,0.158,0.0035,false
-Gula Pasir Lokal,Kalimantan Tengah,2026-12-16,20250.0,0.0,0.0,0.125,0.0058,false
-Gula Pasir Lokal,Kalimantan Timur,2026-12-16,20150.0,0.005,0.01,0.0892,0.0063,false
-Gula Pasir Lokal,Kalimantan Utara,2026-12-16,20000.0,0.0,0.0,0.0526,0.0,false
-Gula Pasir Lokal,Kepulauan Bangka Belitung,2026-12-16,19000.0,0.0,0.0133,0.0734,0.0045,false
-Gula Pasir Lokal,Kepulauan Riau,2026-12-16,15850.0,0.0063,0.0063,-0.0891,0.0048,false
-Gula Pasir Lokal,Lampung,2026-12-16,19150.0,0.0,0.0079,0.0912,0.0029,false
-Gula Pasir Lokal,Maluku,2026-12-16,21150.0,0.012,0.0444,0.1589,0.004,false
-Gula Pasir Lokal,Maluku Utara,2026-12-16,21750.0,0.0,0.0357,0.061,0.0057,false
-Gula Pasir Lokal,Nusa Tenggara Barat,2026-12-16,19400.0,0.0,0.0,0.1054,0.003,false
-Gula Pasir Lokal,Nusa Tenggara Timur,2026-12-16,19750.0,0.0,0.0077,0.0313,0.0007,false
-Gula Pasir Lokal,Papua,2026-12-16,23000.0,0.02,0.0314,0.0575,0.0022,false
-Gula Pasir Lokal,Papua Barat,2026-12-16,20500.0,0.0,0.0,0.0649,0.0035,false
-Gula Pasir Lokal,Riau,2026-12-16,19450.0,0.0,0.0078,0.0958,0.0038,false
-Gula Pasir Lokal,Semua Provinsi,2026-12-16,19800.0,0.0051,0.0128,0.0879,0.0032,false
-Gula Pasir Lokal,Sulawesi Barat,2026-12-16,19250.0,0.0,0.0,0.0694,0.0074,false
-Gula Pasir Lokal,Sulawesi Selatan,2026-12-16,19500.0,0.0156,0.0263,0.1017,0.0029,false
-Gula Pasir Lokal,Sulawesi Tengah,2026-12-16,21250.0,0.0,0.0366,0.1394,0.0216,false
-Gula Pasir Lokal,Sulawesi Tenggara,2026-12-16,21000.0,0.0169,0.0553,0.157,0.0039,false
-Gula Pasir Lokal,Sulawesi Utara,2026-12-16,20750.0,0.0,0.0073,0.1433,0.0029,false
-Gula Pasir Lokal,Sumatera Barat,2026-12-16,19400.0,-0.0026,0.0,0.1023,0.0023,false
-Gula Pasir Lokal,Sumatera Selatan,2026-12-16,18750.0,0.0,0.0,0.0446,0.0055,false
-Gula Pasir Lokal,Sumatera Utara,2026-12-16,19900.0,0.0,0.0076,0.0365,0.002,false
-Minyak Goreng Curah,Aceh,2026-12-16,19900.0,0.0,0.0025,0.0205,0.0051,false
-Minyak Goreng Curah,Bali,2026-12-16,21700.0,0.0,-0.0114,0.1157,0.001,false
-Minyak Goreng Curah,Banten,2026-12-16,17850.0,0.0,-0.0056,0.05,0.0057,false
-Minyak Goreng Curah,Bengkulu,2026-12-16,20000.0,0.0,0.0,0.1111,0.0,false
-Minyak Goreng Curah,DI Yogyakarta,2026-12-16,20500.0,0.0123,0.0,0.1389,0.0027,false
-Minyak Goreng Curah,DKI Jakarta,2026-12-16,21950.0,0.0,0.0,0.0786,0.0016,false
-Minyak Goreng Curah,Gorontalo,2026-12-16,21500.0,0.0,-0.0115,0.067,0.0018,false
-Minyak Goreng Curah,Jambi,2026-12-16,20250.0,-0.0074,-0.0122,0.08,0.0011,false
-Minyak Goreng Curah,Jawa Barat,2026-12-16,21150.0,-0.0047,-0.0117,0.0791,0.0018,false
-Minyak Goreng Curah,Jawa Tengah,2026-12-16,20000.0,0.0025,-0.0123,0.061,0.0018,false
-Minyak Goreng Curah,Jawa Timur,2026-12-16,20950.0,0.0,-0.0048,0.0827,0.0025,false
-Minyak Goreng Curah,Kalimantan Barat,2026-12-16,19000.0,0.0,0.0,0.0795,0.0029,false
-Minyak Goreng Curah,Kalimantan Selatan,2026-12-16,18600.0,0.0,0.0,0.072,0.018,false
-Minyak Goreng Curah,Kalimantan Tengah,2026-12-16,18950.0,0.0,0.0,0.128,0.0019,false
-Minyak Goreng Curah,Kalimantan Timur,2026-12-16,21000.0,-0.0118,-0.0071,0.0909,0.0159,false
-Minyak Goreng Curah,Kalimantan Utara,2026-12-16,19500.0,0.0,-0.025,0.0263,0.0031,false
-Minyak Goreng Curah,Kepulauan Riau,2026-12-16,19500.0,0.0,0.0,0.0803,0.0391,false
-Minyak Goreng Curah,Lampung,2026-12-16,21050.0,-0.0071,-0.0117,0.1227,0.002,false
-Minyak Goreng Curah,Maluku,2026-12-16,16000.0,0.0,0.0,0.0,,false
-Minyak Goreng Curah,Maluku Utara,2026-12-16,24000.0,0.0,0.0,0.0435,0.0148,false
-Minyak Goreng Curah,Nusa Tenggara Barat,2026-12-16,22600.0,0.0,-0.0109,0.13,0.0012,false
-Minyak Goreng Curah,Nusa Tenggara Timur,2026-12-16,17000.0,0.0,0.0,-0.0286,0.005,false
-Minyak Goreng Curah,Papua,2026-12-16,23300.0,0.0065,0.013,0.0664,0.0024,false
-Minyak Goreng Curah,Riau,2026-12-16,20650.0,0.0,-0.0236,0.0897,0.0049,false
-Minyak Goreng Curah,Semua Provinsi,2026-12-16,20200.0,-0.0025,-0.0049,0.0745,0.002,false
-Minyak Goreng Curah,Sulawesi Barat,2026-12-16,19000.0,0.0,-0.0428,0.1014,0.0054,false
-Minyak Goreng Curah,Sulawesi Selatan,2026-12-16,19250.0,-0.0077,-0.0153,0.0694,0.0072,false
-Minyak Goreng Curah,Sulawesi Tengah,2026-12-16,20700.0,0.0,0.1342,0.1829,0.0314,false
-Minyak Goreng Curah,Sulawesi Tenggara,2026-12-16,19000.0,0.0,0.0,0.0857,0.0,false
-Minyak Goreng Curah,Sulawesi Utara,2026-12-16,16800.0,0.0,-0.0059,0.098,0.0014,false
-Minyak Goreng Curah,Sumatera Barat,2026-12-16,19600.0,0.0,-0.02,0.0426,0.0018,false
-Minyak Goreng Curah,Sumatera Selatan,2026-12-16,20900.0,0.0072,0.0,0.0121,0.0025,false
-Minyak Goreng Curah,Sumatera Utara,2026-12-16,20400.0,-0.0121,-0.0121,-0.0309,0.0022,false
-Minyak Goreng Kemasan Bermerk 1,Aceh,2026-12-16,24400.0,0.0104,0.0104,0.0495,0.0029,false
-Minyak Goreng Kemasan Bermerk 1,Bali,2026-12-16,23200.0,0.0,0.0,0.0791,0.0018,false
-Minyak Goreng Kemasan Bermerk 1,Banten,2026-12-16,18750.0,0.019,0.0108,0.0135,0.0054,false
-Minyak Goreng Kemasan Bermerk 1,Bengkulu,2026-12-16,24000.0,0.0,0.0,0.1401,0.0,false
-Minyak Goreng Kemasan Bermerk 1,DI Yogyakarta,2026-12-16,24500.0,0.0,0.0208,0.1264,0.0026,false
-Minyak Goreng Kemasan Bermerk 1,DKI Jakarta,2026-12-16,23200.0,0.0,0.0,0.0892,0.0014,false
-Minyak Goreng Kemasan Bermerk 1,Gorontalo,2026-12-16,31450.0,0.0,0.0,0.0864,0.0037,false
-Minyak Goreng Kemasan Bermerk 1,Jambi,2026-12-16,24250.0,-0.0102,-0.0102,0.0899,0.0014,false
-Minyak Goreng Kemasan Bermerk 1,Jawa Barat,2026-12-16,23350.0,0.0,0.0021,0.0736,0.0015,false
-Minyak Goreng Kemasan Bermerk 1,Jawa Tengah,2026-12-16,22900.0,0.0,0.0,0.0879,0.0024,false
-Minyak Goreng Kemasan Bermerk 1,Jawa Timur,2026-12-16,22800.0,0.0,-0.0065,0.078,0.002,false
-Minyak Goreng Kemasan Bermerk 1,Kalimantan Barat,2026-12-16,23950.0,0.0,0.0,0.0837,0.0035,false
-Minyak Goreng Kemasan Bermerk 1,Kalimantan Selatan,2026-12-16,24500.0,0.0,0.0,0.0606,0.0018,false
-Minyak Goreng Kemasan Bermerk 1,Kalimantan Tengah,2026-12-16,26650.0,0.0,0.0,0.1104,0.0062,false
-Minyak Goreng Kemasan Bermerk 1,Kalimantan Timur,2026-12-16,25100.0,0.0,0.0,0.1156,0.0253,false
-Minyak Goreng Kemasan Bermerk 1,Kalimantan Utara,2026-12-16,24350.0,0.0,0.0,0.1459,0.0029,false
-Minyak Goreng Kemasan Bermerk 1,Kepulauan Bangka Belitung,2026-12-16,21900.0,0.0,0.0,0.1089,0.0015,false
-Minyak Goreng Kemasan Bermerk 1,Kepulauan Riau,2026-12-16,21350.0,-0.007,-0.007,0.0648,0.0023,false
-Minyak Goreng Kemasan Bermerk 1,Lampung,2026-12-16,23100.0,0.0,0.0,0.0719,0.0009,false
-Minyak Goreng Kemasan Bermerk 1,Maluku,2026-12-16,26750.0,0.0328,-0.0147,0.1432,0.0073,false
-Minyak Goreng Kemasan Bermerk 1,Maluku Utara,2026-12-16,26000.0,0.0,-0.0545,0.04,0.0114,false
-Minyak Goreng Kemasan Bermerk 1,Nusa Tenggara Barat,2026-12-16,24950.0,0.0,0.0,0.0754,0.0038,false
-Minyak Goreng Kemasan Bermerk 1,Nusa Tenggara Timur,2026-12-16,24750.0,-0.006,-0.006,0.0465,0.0026,false
-Minyak Goreng Kemasan Bermerk 1,Papua,2026-12-16,30350.0,0.005,0.01,0.0898,0.0008,false
-Minyak Goreng Kemasan Bermerk 1,Papua Barat,2026-12-16,27400.0,-0.0036,-0.0036,0.0682,0.0026,false
-Minyak Goreng Kemasan Bermerk 1,Riau,2026-12-16,22550.0,-0.0066,-0.011,0.0687,0.0044,false
-Minyak Goreng Kemasan Bermerk 1,Semua Provinsi,2026-12-16,24300.0,0.0021,-0.0041,0.08,0.0027,false
-Minyak Goreng Kemasan Bermerk 1,Sulawesi Barat,2026-12-16,23900.0,0.0,-0.0245,0.0324,0.0036,false
-Minyak Goreng Kemasan Bermerk 1,Sulawesi Selatan,2026-12-16,23600.0,0.0021,0.0043,0.0977,0.0022,false
-Minyak Goreng Kemasan Bermerk 1,Sulawesi Tengah,2026-12-16,23750.0,0.0,0.0,0.0556,0.0243,false
-Minyak Goreng Kemasan Bermerk 1,Sulawesi Tenggara,2026-12-16,25950.0,0.0,-0.0152,0.0813,0.0025,false
-Minyak Goreng Kemasan Bermerk 1,Sulawesi Utara,2026-12-16,22700.0,0.0,-0.0216,0.0607,0.0035,false
-Minyak Goreng Kemasan Bermerk 1,Sumatera Barat,2026-12-16,25050.0,0.0,0.0,0.0821,0.0008,false
-Minyak Goreng Kemasan Bermerk 1,Sumatera Selatan,2026-12-16,21500.0,0.0047,0.0,0.0412,0.0034,false
-Minyak Goreng Kemasan Bermerk 1,Sumatera Utara,2026-12-16,22800.0,0.0,0.0,0.0556,0.0025,false
-Minyak Goreng Kemasan Bermerk 2,Aceh,2026-12-16,24500.0,0.0041,0.0041,0.0493,0.0032,false
-Minyak Goreng Kemasan Bermerk 2,Bali,2026-12-16,24300.0,-0.0041,-0.0021,0.1198,0.002,false
-Minyak Goreng Kemasan Bermerk 2,Banten,2026-12-16,23350.0,0.0,-0.0127,0.0542,0.0024,false
-Minyak Goreng Kemasan Bermerk 2,Bengkulu,2026-12-16,23500.0,0.0,0.0,0.1463,0.0013,false
-Minyak Goreng Kemasan Bermerk 2,DI Yogyakarta,2026-12-16,23750.0,0.0,0.0,0.131,0.0,false
-Minyak Goreng Kemasan Bermerk 2,DKI Jakarta,2026-12-16,23350.0,0.0,0.0,0.1093,0.0008,false
-Minyak Goreng Kemasan Bermerk 2,Gorontalo,2026-12-16,31450.0,0.0,0.0113,0.0697,0.0043,false
-Minyak Goreng Kemasan Bermerk 2,Jambi,2026-12-16,22900.0,-0.0043,-0.0043,0.145,0.0005,false
-Minyak Goreng Kemasan Bermerk 2,Jawa Barat,2026-12-16,22650.0,0.0,0.0022,0.0735,0.0018,false
-Minyak Goreng Kemasan Bermerk 2,Jawa Tengah,2026-12-16,22150.0,0.0,0.0023,0.102,0.0012,false
-Minyak Goreng Kemasan Bermerk 2,Jawa Timur,2026-12-16,22250.0,0.0,0.0,0.0775,0.0015,false
-Minyak Goreng Kemasan Bermerk 2,Kalimantan Barat,2026-12-16,23200.0,0.0,0.0,0.0791,0.0066,false
-Minyak Goreng Kemasan Bermerk 2,Kalimantan Selatan,2026-12-16,24500.0,0.0,0.0062,0.0817,0.0013,false
-Minyak Goreng Kemasan Bermerk 2,Kalimantan Tengah,2026-12-16,24650.0,0.0,0.0,0.1079,0.0057,false
-Minyak Goreng Kemasan Bermerk 2,Kalimantan Timur,2026-12-16,24100.0,-0.0041,-0.0021,0.1476,0.0105,false
-Minyak Goreng Kemasan Bermerk 2,Kalimantan Utara,2026-12-16,23450.0,0.0,0.0,0.0984,0.0057,false
-Minyak Goreng Kemasan Bermerk 2,Kepulauan Bangka Belitung,2026-12-16,19250.0,0.0,0.0,0.0876,0.0029,false
-Minyak Goreng Kemasan Bermerk 2,Kepulauan Riau,2026-12-16,20050.0,-0.005,-0.005,0.0986,0.0128,false
-Minyak Goreng Kemasan Bermerk 2,Lampung,2026-12-16,21200.0,-0.007,-0.007,0.1367,0.0018,false
-Minyak Goreng Kemasan Bermerk 2,Maluku,2026-12-16,26250.0,0.0,0.0,0.1339,0.0075,false
-Minyak Goreng Kemasan Bermerk 2,Maluku Utara,2026-12-16,21500.0,0.0,-0.0753,0.0,0.017,false
-Minyak Goreng Kemasan Bermerk 2,Nusa Tenggara Barat,2026-12-16,22550.0,0.0,-0.0044,0.0416,0.0053,false
-Minyak Goreng Kemasan Bermerk 2,Nusa Tenggara Timur,2026-12-16,23700.0,0.0,0.0216,0.0652,0.0027,false
-Minyak Goreng Kemasan Bermerk 2,Papua,2026-12-16,27500.0,0.011,0.011,0.0827,0.0023,false
-Minyak Goreng Kemasan Bermerk 2,Papua Barat,2026-12-16,23750.0,0.0,0.0,0.0795,0.0039,false
-Minyak Goreng Kemasan Bermerk 2,Riau,2026-12-16,22350.0,-0.0067,0.0136,0.1521,0.0069,false
-Minyak Goreng Kemasan Bermerk 2,Semua Provinsi,2026-12-16,23550.0,0.0,-0.0021,0.0953,0.003,false
-Minyak Goreng Kemasan Bermerk 2,Sulawesi Barat,2026-12-16,25100.0,0.0,-0.0118,0.0842,0.002,false
-Minyak Goreng Kemasan Bermerk 2,Sulawesi Selatan,2026-12-16,22750.0,0.0066,-0.0087,0.1375,0.003,false
-Minyak Goreng Kemasan Bermerk 2,Sulawesi Tengah,2026-12-16,24900.0,0.0,0.0101,0.1448,0.0023,false
-Minyak Goreng Kemasan Bermerk 2,Sulawesi Tenggara,2026-12-16,25150.0,0.0,0.0,0.1253,0.0021,false
-Minyak Goreng Kemasan Bermerk 2,Sulawesi Utara,2026-12-16,22900.0,0.0,-0.0151,0.109,0.0026,false
-Minyak Goreng Kemasan Bermerk 2,Sumatera Barat,2026-12-16,23100.0,0.0,-0.0065,0.1324,0.0023,false
-Minyak Goreng Kemasan Bermerk 2,Sumatera Selatan,2026-12-16,21650.0,0.007,0.0,0.0117,0.0062,false
-Minyak Goreng Kemasan Bermerk 2,Sumatera Utara,2026-12-16,23200.0,0.0,0.0022,0.0357,0.0011,false
-Telur Ayam Ras Segar,Aceh,2026-12-16,28550.0,0.0124,0.0142,-0.208,0.0042,false
-Telur Ayam Ras Segar,Bali,2026-12-16,28650.0,0.0,0.0,-0.0607,0.0022,false
-Telur Ayam Ras Segar,Banten,2026-12-16,29150.0,0.0467,0.1707,-0.0848,0.0115,false
-Telur Ayam Ras Segar,Bengkulu,2026-12-16,27600.0,0.0147,0.0376,-0.0891,0.0056,false
-Telur Ayam Ras Segar,DI Yogyakarta,2026-12-16,29400.0,0.0633,0.2124,-0.0516,0.0098,false
-Telur Ayam Ras Segar,DKI Jakarta,2026-12-16,29000.0,0.0681,0.1741,-0.0837,0.0114,false
-Telur Ayam Ras Segar,Gorontalo,2026-12-16,32300.0,0.0,-0.0062,-0.1511,0.0049,false
-Telur Ayam Ras Segar,Jambi,2026-12-16,26650.0,0.0114,0.029,-0.0682,0.0038,false
-Telur Ayam Ras Segar,Jawa Barat,2026-12-16,29100.0,0.0468,0.1781,-0.0732,0.0084,false
-Telur Ayam Ras Segar,Jawa Tengah,2026-12-16,28100.0,0.0505,0.1832,-0.0649,0.0068,false
-Telur Ayam Ras Segar,Jawa Timur,2026-12-16,27400.0,0.0418,0.181,-0.1002,0.0088,false
-Telur Ayam Ras Segar,Kalimantan Barat,2026-12-16,33400.0,0.0214,0.0879,-0.0305,0.0058,false
-Telur Ayam Ras Segar,Kalimantan Selatan,2026-12-16,31250.0,0.054,0.0927,-0.034,0.0059,false
-Telur Ayam Ras Segar,Kalimantan Tengah,2026-12-16,33800.0,0.0242,0.0629,-0.0174,0.0061,false
-Telur Ayam Ras Segar,Kalimantan Timur,2026-12-16,29750.0,0.0,0.0119,-0.06,0.0271,false
-Telur Ayam Ras Segar,Kalimantan Utara,2026-12-16,29900.0,0.0136,0.0222,-0.1048,0.0053,false
-Telur Ayam Ras Segar,Kepulauan Bangka Belitung,2026-12-16,31750.0,-0.0063,-0.0063,-0.0261,0.0097,false
-Telur Ayam Ras Segar,Kepulauan Riau,2026-12-16,30250.0,0.0083,0.0033,-0.0472,0.0091,false
-Telur Ayam Ras Segar,Lampung,2026-12-16,27950.0,0.0567,0.0918,-0.0412,0.0058,false
-Telur Ayam Ras Segar,Maluku,2026-12-16,35600.0,0.0114,0.0114,-0.0273,0.0022,false
-Telur Ayam Ras Segar,Maluku Utara,2026-12-16,40900.0,0.0,0.0174,0.0555,0.019,false
-Telur Ayam Ras Segar,Nusa Tenggara Barat,2026-12-16,28950.0,-0.0017,0.0194,-0.0508,0.0061,false
-Telur Ayam Ras Segar,Nusa Tenggara Timur,2026-12-16,32050.0,0.0207,0.0289,-0.0697,0.0039,false
-Telur Ayam Ras Segar,Papua,2026-12-16,38400.0,0.0226,0.0105,-0.0471,0.0037,false
-Telur Ayam Ras Segar,Papua Barat,2026-12-16,35200.0,0.0353,0.0353,-0.0963,0.0049,false
-Telur Ayam Ras Segar,Riau,2026-12-16,28600.0,0.0124,0.0344,-0.1488,0.0061,false
-Telur Ayam Ras Segar,Semua Provinsi,2026-12-16,30300.0,0.0202,0.0448,-0.0776,0.0024,false
-Telur Ayam Ras Segar,Sulawesi Barat,2026-12-16,25400.0,0.018,-0.0912,-0.073,0.0103,false
-Telur Ayam Ras Segar,Sulawesi Selatan,2026-12-16,24900.0,0.0268,0.0418,-0.1011,0.0057,false
-Telur Ayam Ras Segar,Sulawesi Tengah,2026-12-16,29300.0,-0.0217,-0.0217,-0.0915,0.0088,false
-Telur Ayam Ras Segar,Sulawesi Tenggara,2026-12-16,29200.0,0.03,0.021,-0.0875,0.0051,false
-Telur Ayam Ras Segar,Sulawesi Utara,2026-12-16,30200.0,0.0,-0.0163,-0.1025,0.0022,false
-Telur Ayam Ras Segar,Sumatera Barat,2026-12-16,29450.0,0.0138,0.0297,-0.05,0.0019,false
-Telur Ayam Ras Segar,Sumatera Selatan,2026-12-16,28050.0,0.009,0.0181,-0.0773,0.006,false
-Telur Ayam Ras Segar,Sumatera Utara,2026-12-16,30350.0,0.005,0.01,-0.2188,0.0039,false
+Bawang Merah Ukuran Sedang,Aceh,2026-12-17,37600.0,0.019,0.1224,-0.2606,0.0151,false
+Bawang Merah Ukuran Sedang,Bali,2026-12-17,34650.0,0.0761,0.1088,-0.3375,0.0094,false
+Bawang Merah Ukuran Sedang,Banten,2026-12-17,40650.0,0.0163,0.0125,-0.0761,0.0113,false
+Bawang Merah Ukuran Sedang,Bengkulu,2026-12-17,44500.0,0.0171,0.0471,-0.0853,0.011,false
+Bawang Merah Ukuran Sedang,DI Yogyakarta,2026-12-17,39500.0,-0.0125,0.0064,-0.1551,0.005,false
+Bawang Merah Ukuran Sedang,DKI Jakarta,2026-12-17,43400.0,0.037,0.1029,-0.1523,0.0162,false
+Bawang Merah Ukuran Sedang,Gorontalo,2026-12-17,47650.0,0.0438,0.1238,-0.2624,0.02,false
+Bawang Merah Ukuran Sedang,Jambi,2026-12-17,36150.0,0.014,0.0478,-0.1494,0.0162,false
+Bawang Merah Ukuran Sedang,Jawa Barat,2026-12-17,39950.0,0.0191,0.0597,-0.1427,0.0123,false
+Bawang Merah Ukuran Sedang,Jawa Tengah,2026-12-17,35050.0,0.0086,0.0416,-0.2736,0.0062,false
+Bawang Merah Ukuran Sedang,Jawa Timur,2026-12-17,35200.0,0.0476,0.1228,-0.3078,0.0074,false
+Bawang Merah Ukuran Sedang,Kalimantan Barat,2026-12-17,45650.0,0.0592,0.0678,-0.0665,0.0158,false
+Bawang Merah Ukuran Sedang,Kalimantan Selatan,2026-12-17,37250.0,0.0597,0.0924,-0.324,0.0091,false
+Bawang Merah Ukuran Sedang,Kalimantan Tengah,2026-12-17,41750.0,0.0774,0.0437,-0.282,0.0148,false
+Bawang Merah Ukuran Sedang,Kalimantan Timur,2026-12-17,40750.0,0.0343,0.0823,-0.2974,0.022,false
+Bawang Merah Ukuran Sedang,Kalimantan Utara,2026-12-17,45250.0,-0.0088,0.0378,-0.1682,0.0105,false
+Bawang Merah Ukuran Sedang,Kepulauan Bangka Belitung,2026-12-17,42150.0,0.0218,0.0877,-0.2473,0.0139,false
+Bawang Merah Ukuran Sedang,Kepulauan Riau,2026-12-17,51750.0,0.0626,0.1165,0.1046,0.028,false
+Bawang Merah Ukuran Sedang,Lampung,2026-12-17,33900.0,0.0463,0.0848,-0.2024,0.0102,false
+Bawang Merah Ukuran Sedang,Maluku,2026-12-17,43750.0,0.0294,0.0938,-0.2635,0.0072,false
+Bawang Merah Ukuran Sedang,Maluku Utara,2026-12-17,57500.0,0.15,0.0,-0.1481,0.0267,true
+Bawang Merah Ukuran Sedang,Nusa Tenggara Barat,2026-12-17,30000.0,0.0657,0.1472,-0.403,0.0195,false
+Bawang Merah Ukuran Sedang,Nusa Tenggara Timur,2026-12-17,33750.0,0.125,0.0664,-0.2059,0.0153,true
+Bawang Merah Ukuran Sedang,Papua,2026-12-17,63400.0,0.0024,0.0351,-0.0865,0.0061,false
+Bawang Merah Ukuran Sedang,Papua Barat,2026-12-17,58750.0,0.0682,0.119,-0.1754,0.0185,false
+Bawang Merah Ukuran Sedang,Riau,2026-12-17,37050.0,0.0068,0.0881,-0.2353,0.0184,false
+Bawang Merah Ukuran Sedang,Semua Provinsi,2026-12-17,41550.0,0.0401,0.0723,-0.2146,0.0041,false
+Bawang Merah Ukuran Sedang,Sulawesi Barat,2026-12-17,39150.0,0.044,0.044,-0.2248,0.0089,false
+Bawang Merah Ukuran Sedang,Sulawesi Selatan,2026-12-17,36500.0,0.0282,0.0896,-0.3259,0.0099,false
+Bawang Merah Ukuran Sedang,Sulawesi Tengah,2026-12-17,42750.0,0.0892,0.092,-0.2723,0.0203,false
+Bawang Merah Ukuran Sedang,Sulawesi Tenggara,2026-12-17,43150.0,0.0788,0.0952,-0.2496,0.013,false
+Bawang Merah Ukuran Sedang,Sulawesi Utara,2026-12-17,42500.0,0.0455,0.0625,-0.2845,0.0116,false
+Bawang Merah Ukuran Sedang,Sumatera Barat,2026-12-17,36400.0,0.0041,0.043,-0.1364,0.0153,false
+Bawang Merah Ukuran Sedang,Sumatera Selatan,2026-12-17,38250.0,0.0,0.1333,-0.2073,0.0101,false
+Bawang Merah Ukuran Sedang,Sumatera Utara,2026-12-17,38700.0,0.0488,0.084,-0.26,0.0088,false
+Bawang Putih Ukuran Sedang,Aceh,2026-12-17,34000.0,0.0044,-0.0116,-0.126,0.0129,false
+Bawang Putih Ukuran Sedang,Bali,2026-12-17,31300.0,0.0081,0.0,-0.0601,0.0038,false
+Bawang Putih Ukuran Sedang,Banten,2026-12-17,34900.0,0.0116,-0.0127,-0.0529,0.0076,false
+Bawang Putih Ukuran Sedang,Bengkulu,2026-12-17,37500.0,0.0,0.0204,-0.1071,0.0053,false
+Bawang Putih Ukuran Sedang,DI Yogyakarta,2026-12-17,42250.0,-0.0231,-0.0231,0.0696,0.0033,false
+Bawang Putih Ukuran Sedang,DKI Jakarta,2026-12-17,43950.0,0.0,0.0,-0.0045,0.0,false
+Bawang Putih Ukuran Sedang,Gorontalo,2026-12-17,39750.0,0.0285,0.0258,-0.0524,0.0101,false
+Bawang Putih Ukuran Sedang,Jambi,2026-12-17,32900.0,0.0,-0.0075,0.0362,0.0029,false
+Bawang Putih Ukuran Sedang,Jawa Barat,2026-12-17,38150.0,0.0173,0.0146,-0.023,0.0095,false
+Bawang Putih Ukuran Sedang,Jawa Tengah,2026-12-17,36800.0,0.0,-0.0014,0.0529,0.0026,false
+Bawang Putih Ukuran Sedang,Jawa Timur,2026-12-17,28050.0,-0.0036,-0.0106,-0.0981,0.0073,false
+Bawang Putih Ukuran Sedang,Kalimantan Barat,2026-12-17,36400.0,-0.0149,-0.0068,0.0612,0.0104,false
+Bawang Putih Ukuran Sedang,Kalimantan Selatan,2026-12-17,35150.0,0.0293,0.0293,-0.0396,0.0069,false
+Bawang Putih Ukuran Sedang,Kalimantan Tengah,2026-12-17,39750.0,0.0063,0.0352,0.0461,0.0069,false
+Bawang Putih Ukuran Sedang,Kalimantan Timur,2026-12-17,39500.0,0.0025,0.0647,-0.0271,0.0341,false
+Bawang Putih Ukuran Sedang,Kalimantan Utara,2026-12-17,42250.0,0.0096,0.0267,-0.0152,0.0039,false
+Bawang Putih Ukuran Sedang,Kepulauan Bangka Belitung,2026-12-17,34900.0,0.0,-0.021,-0.0876,0.0104,false
+Bawang Putih Ukuran Sedang,Kepulauan Riau,2026-12-17,34250.0,0.161,0.161,0.0224,0.0289,true
+Bawang Putih Ukuran Sedang,Lampung,2026-12-17,34650.0,0.0,-0.0212,0.0,0.0049,false
+Bawang Putih Ukuran Sedang,Maluku,2026-12-17,42000.0,0.0145,0.0182,-0.0118,0.0055,false
+Bawang Putih Ukuran Sedang,Maluku Utara,2026-12-17,55000.0,0.1579,-0.0222,0.0,0.0311,true
+Bawang Putih Ukuran Sedang,Nusa Tenggara Barat,2026-12-17,33150.0,0.0,-0.003,-0.0779,0.0049,false
+Bawang Putih Ukuran Sedang,Nusa Tenggara Timur,2026-12-17,42500.0,0.0303,0.0,-0.0374,0.0078,false
+Bawang Putih Ukuran Sedang,Papua,2026-12-17,54500.0,-0.01,0.0093,0.0093,0.0039,false
+Bawang Putih Ukuran Sedang,Papua Barat,2026-12-17,50000.0,0.0,0.0,-0.0476,0.0069,false
+Bawang Putih Ukuran Sedang,Riau,2026-12-17,32150.0,-0.0168,-0.0302,-0.1107,0.0086,false
+Bawang Putih Ukuran Sedang,Semua Provinsi,2026-12-17,38200.0,0.0079,0.0013,-0.0426,0.0042,false
+Bawang Putih Ukuran Sedang,Sulawesi Barat,2026-12-17,38100.0,0.0,-0.0168,-0.0439,0.0021,false
+Bawang Putih Ukuran Sedang,Sulawesi Selatan,2026-12-17,35600.0,-0.0166,-0.0097,-0.0619,0.0109,false
+Bawang Putih Ukuran Sedang,Sulawesi Tengah,2026-12-17,40150.0,-0.0267,0.0,-0.0207,0.0195,false
+Bawang Putih Ukuran Sedang,Sulawesi Tenggara,2026-12-17,44750.0,0.0,-0.0197,-0.0324,0.0053,false
+Bawang Putih Ukuran Sedang,Sulawesi Utara,2026-12-17,37500.0,0.0,-0.017,-0.1329,0.0077,false
+Bawang Putih Ukuran Sedang,Sumatera Barat,2026-12-17,32250.0,-0.0153,-0.0271,-0.0153,0.0044,false
+Bawang Putih Ukuran Sedang,Sumatera Selatan,2026-12-17,35500.0,0.0365,0.0677,-0.1288,0.011,false
+Bawang Putih Ukuran Sedang,Sumatera Utara,2026-12-17,34400.0,-0.0029,0.0147,-0.178,0.0031,false
+Beras Kualitas Bawah I,Aceh,2026-12-17,15100.0,0.0,-0.0033,0.0203,0.0017,false
+Beras Kualitas Bawah I,Bali,2026-12-17,13150.0,0.0,0.0,0.0958,0.0,false
+Beras Kualitas Bawah I,Banten,2026-12-17,15350.0,0.0,0.0,0.1083,0.0,false
+Beras Kualitas Bawah I,Bengkulu,2026-12-17,15850.0,0.0,0.0063,0.1045,0.0009,false
+Beras Kualitas Bawah I,DI Yogyakarta,2026-12-17,13750.0,0.0,0.0,0.0456,0.0,false
+Beras Kualitas Bawah I,DKI Jakarta,2026-12-17,15150.0,0.0066,0.0066,0.0271,0.0009,false
+Beras Kualitas Bawah I,Jambi,2026-12-17,13350.0,0.0,0.0,0.0191,0.0024,false
+Beras Kualitas Bawah I,Jawa Barat,2026-12-17,14750.0,0.0034,0.0034,0.0688,0.001,false
+Beras Kualitas Bawah I,Jawa Tengah,2026-12-17,14500.0,0.0,0.0,0.0432,0.0041,false
+Beras Kualitas Bawah I,Jawa Timur,2026-12-17,14650.0,0.0138,0.0138,0.0812,0.0024,false
+Beras Kualitas Bawah I,Kalimantan Barat,2026-12-17,15650.0,0.0,0.0064,0.0433,0.0028,false
+Beras Kualitas Bawah I,Kalimantan Selatan,2026-12-17,16750.0,0.0,0.0,0.1056,0.0113,false
+Beras Kualitas Bawah I,Kalimantan Tengah,2026-12-17,18750.0,0.0,0.0,0.1261,0.0063,false
+Beras Kualitas Bawah I,Kalimantan Timur,2026-12-17,14150.0,-0.0987,-0.09,-0.1101,0.0277,false
+Beras Kualitas Bawah I,Kalimantan Utara,2026-12-17,16550.0,0.0,0.0,-0.0265,0.0151,false
+Beras Kualitas Bawah I,Kepulauan Bangka Belitung,2026-12-17,12500.0,0.0,-0.004,-0.0079,0.0028,false
+Beras Kualitas Bawah I,Kepulauan Riau,2026-12-17,14150.0,0.0217,0.0217,0.0291,0.0077,false
+Beras Kualitas Bawah I,Lampung,2026-12-17,15850.0,0.0063,0.0292,0.1281,0.0019,false
+Beras Kualitas Bawah I,Maluku,2026-12-17,15900.0,0.0,0.0095,0.0325,0.0021,false
+Beras Kualitas Bawah I,Maluku Utara,2026-12-17,17500.0,0.0,0.0,0.129,0.0239,false
+Beras Kualitas Bawah I,Nusa Tenggara Barat,2026-12-17,14000.0,0.0,0.037,0.0182,0.007,false
+Beras Kualitas Bawah I,Nusa Tenggara Timur,2026-12-17,13000.0,0.0,0.0,-0.0189,0.0,false
+Beras Kualitas Bawah I,Papua,2026-12-17,17850.0,0.0028,0.0028,0.0318,0.0008,false
+Beras Kualitas Bawah I,Papua Barat,2026-12-17,12950.0,0.0,0.0,-0.0443,0.0007,false
+Beras Kualitas Bawah I,Riau,2026-12-17,17000.0,0.0029,0.0089,0.1039,0.0037,false
+Beras Kualitas Bawah I,Semua Provinsi,2026-12-17,15000.0,0.0,0.0,0.0417,0.0024,false
+Beras Kualitas Bawah I,Sulawesi Barat,2026-12-17,13800.0,0.0073,0.0073,0.0337,0.0009,false
+Beras Kualitas Bawah I,Sulawesi Selatan,2026-12-17,13500.0,0.0037,0.0037,0.0425,0.003,false
+Beras Kualitas Bawah I,Sulawesi Tengah,2026-12-17,15600.0,0.023,0.0065,0.0722,0.0059,false
+Beras Kualitas Bawah I,Sulawesi Tenggara,2026-12-17,15150.0,0.0,-0.0033,0.0341,0.0016,false
+Beras Kualitas Bawah I,Sulawesi Utara,2026-12-17,14650.0,0.0,0.0,0.0655,0.0014,false
+Beras Kualitas Bawah I,Sumatera Barat,2026-12-17,16850.0,0.003,0.009,0.0,0.0009,false
+Beras Kualitas Bawah I,Sumatera Selatan,2026-12-17,14450.0,0.0,0.0,0.0509,0.0009,false
+Beras Kualitas Bawah I,Sumatera Utara,2026-12-17,13500.0,0.0,0.0037,0.015,0.001,false
+Beras Kualitas Bawah II,Aceh,2026-12-17,15100.0,0.0,0.0033,0.0168,0.0019,false
+Beras Kualitas Bawah II,Bali,2026-12-17,16000.0,0.0,0.0323,0.0667,0.004,false
+Beras Kualitas Bawah II,Banten,2026-12-17,14850.0,0.0,0.0,0.1124,0.0,false
+Beras Kualitas Bawah II,Bengkulu,2026-12-17,13250.0,0.0,0.0,-0.134,0.0057,false
+Beras Kualitas Bawah II,DI Yogyakarta,2026-12-17,12400.0,0.0,0.0,0.0206,0.0,false
+Beras Kualitas Bawah II,DKI Jakarta,2026-12-17,14450.0,0.007,0.007,0.0396,0.001,false
+Beras Kualitas Bawah II,Jambi,2026-12-17,12700.0,0.0,0.0201,0.0496,0.0036,false
+Beras Kualitas Bawah II,Jawa Barat,2026-12-17,14200.0,0.0035,0.0035,0.0717,0.0015,false
+Beras Kualitas Bawah II,Jawa Tengah,2026-12-17,14150.0,0.0035,0.0035,0.0443,0.0018,false
+Beras Kualitas Bawah II,Jawa Timur,2026-12-17,14450.0,0.014,0.014,0.0743,0.0065,false
+Beras Kualitas Bawah II,Kalimantan Barat,2026-12-17,15000.0,0.0,0.0101,0.0345,0.0051,false
+Beras Kualitas Bawah II,Kalimantan Selatan,2026-12-17,17950.0,0.0,-0.0083,0.1361,0.0165,false
+Beras Kualitas Bawah II,Kalimantan Tengah,2026-12-17,15650.0,0.0,0.0,0.033,0.0053,false
+Beras Kualitas Bawah II,Kalimantan Timur,2026-12-17,14750.0,-0.0101,-0.0034,-0.0034,0.0049,false
+Beras Kualitas Bawah II,Kalimantan Utara,2026-12-17,16150.0,0.0,0.0,-0.0212,0.0068,false
+Beras Kualitas Bawah II,Kepulauan Bangka Belitung,2026-12-17,15300.0,0.0,0.0,-0.0065,0.0082,false
+Beras Kualitas Bawah II,Kepulauan Riau,2026-12-17,13650.0,0.0149,0.0149,-0.0036,0.006,false
+Beras Kualitas Bawah II,Lampung,2026-12-17,15450.0,0.0,0.0369,0.1277,0.0026,false
+Beras Kualitas Bawah II,Maluku,2026-12-17,13400.0,-0.0037,0.0037,0.0113,0.0017,false
+Beras Kualitas Bawah II,Maluku Utara,2026-12-17,17500.0,0.0,0.0,0.0,0.005,false
+Beras Kualitas Bawah II,Nusa Tenggara Barat,2026-12-17,12500.0,0.0,0.0,-0.0196,0.0084,false
+Beras Kualitas Bawah II,Nusa Tenggara Timur,2026-12-17,13500.0,0.0,0.0189,0.0189,0.0024,false
+Beras Kualitas Bawah II,Papua,2026-12-17,17450.0,0.0145,-0.0057,0.0087,0.0031,false
+Beras Kualitas Bawah II,Papua Barat,2026-12-17,17350.0,0.0,0.0,0.0547,0.0,false
+Beras Kualitas Bawah II,Riau,2026-12-17,16050.0,-0.0123,0.0223,0.1978,0.0467,false
+Beras Kualitas Bawah II,Semua Provinsi,2026-12-17,14900.0,0.0034,0.0068,0.0383,0.0025,false
+Beras Kualitas Bawah II,Sulawesi Barat,2026-12-17,13800.0,0.0073,0.0073,0.0185,0.0009,false
+Beras Kualitas Bawah II,Sulawesi Selatan,2026-12-17,13450.0,0.0,0.0,0.0591,0.0029,false
+Beras Kualitas Bawah II,Sulawesi Tengah,2026-12-17,15800.0,0.0096,0.0,0.0748,0.0025,false
+Beras Kualitas Bawah II,Sulawesi Tenggara,2026-12-17,14900.0,0.0,-0.0033,0.0347,0.0015,false
+Beras Kualitas Bawah II,Sulawesi Utara,2026-12-17,13850.0,0.0,-0.0107,0.0375,0.0028,false
+Beras Kualitas Bawah II,Sumatera Barat,2026-12-17,16750.0,0.003,0.006,0.0,0.0006,false
+Beras Kualitas Bawah II,Sumatera Selatan,2026-12-17,15000.0,0.0,0.0,0.0417,0.0043,false
+Beras Kualitas Bawah II,Sumatera Utara,2026-12-17,14150.0,0.0,0.0,0.0291,0.0016,false
+Beras Kualitas Medium I,Aceh,2026-12-17,15900.0,0.0,0.0095,0.089,0.0032,false
+Beras Kualitas Medium I,Bali,2026-12-17,15800.0,0.0032,0.0032,0.0429,0.0018,false
+Beras Kualitas Medium I,Banten,2026-12-17,16750.0,0.0,0.0213,0.1279,0.0019,false
+Beras Kualitas Medium I,Bengkulu,2026-12-17,16950.0,0.003,0.018,0.1042,0.002,false
+Beras Kualitas Medium I,DI Yogyakarta,2026-12-17,15400.0,0.0,0.0,0.0336,0.0,false
+Beras Kualitas Medium I,DKI Jakarta,2026-12-17,17150.0,0.0059,0.0059,0.0331,0.0007,false
+Beras Kualitas Medium I,Gorontalo,2026-12-17,16250.0,0.0,0.0,0.0691,0.002,false
+Beras Kualitas Medium I,Jambi,2026-12-17,17750.0,0.0,0.0201,0.0823,0.004,false
+Beras Kualitas Medium I,Jawa Barat,2026-12-17,15850.0,0.0,0.0,0.0497,0.0013,false
+Beras Kualitas Medium I,Jawa Tengah,2026-12-17,16100.0,0.0,0.0,0.0387,0.0014,false
+Beras Kualitas Medium I,Jawa Timur,2026-12-17,15400.0,0.0098,0.0098,0.0657,0.0009,false
+Beras Kualitas Medium I,Kalimantan Barat,2026-12-17,17400.0,0.0,0.0,0.0265,0.0058,false
+Beras Kualitas Medium I,Kalimantan Selatan,2026-12-17,20650.0,0.0,0.0098,0.2747,0.0112,false
+Beras Kualitas Medium I,Kalimantan Tengah,2026-12-17,20200.0,0.0,0.0,0.0831,0.0033,false
+Beras Kualitas Medium I,Kalimantan Timur,2026-12-17,17000.0,-0.023,-0.023,-0.0029,0.0133,false
+Beras Kualitas Medium I,Kalimantan Utara,2026-12-17,17300.0,0.0,0.0,0.0176,0.0064,false
+Beras Kualitas Medium I,Kepulauan Bangka Belitung,2026-12-17,16700.0,0.0,0.0,0.0603,0.0057,false
+Beras Kualitas Medium I,Kepulauan Riau,2026-12-17,15900.0,0.0461,0.0461,0.0291,0.0082,false
+Beras Kualitas Medium I,Lampung,2026-12-17,16700.0,0.0121,0.0214,0.1284,0.0019,false
+Beras Kualitas Medium I,Maluku,2026-12-17,17500.0,0.0,0.0,0.0204,0.0,false
+Beras Kualitas Medium I,Maluku Utara,2026-12-17,18000.0,-0.0526,0.0,0.0141,0.0096,false
+Beras Kualitas Medium I,Nusa Tenggara Barat,2026-12-17,14150.0,0.0,0.0,0.0366,0.0079,false
+Beras Kualitas Medium I,Nusa Tenggara Timur,2026-12-17,14900.0,0.0,0.0,0.0102,0.0038,false
+Beras Kualitas Medium I,Papua,2026-12-17,19900.0,0.0076,0.0076,0.0392,0.0016,false
+Beras Kualitas Medium I,Papua Barat,2026-12-17,17750.0,-0.0056,-0.0056,0.0057,0.0013,false
+Beras Kualitas Medium I,Riau,2026-12-17,17800.0,0.0,0.0142,0.0659,0.0031,false
+Beras Kualitas Medium I,Semua Provinsi,2026-12-17,16800.0,0.0,0.006,0.0566,0.002,false
+Beras Kualitas Medium I,Sulawesi Barat,2026-12-17,14850.0,0.0102,0.0137,0.0495,0.003,false
+Beras Kualitas Medium I,Sulawesi Selatan,2026-12-17,15000.0,0.0033,0.0033,0.0274,0.0023,false
+Beras Kualitas Medium I,Sulawesi Tengah,2026-12-17,16000.0,0.0,0.0,0.0561,0.0007,false
+Beras Kualitas Medium I,Sulawesi Tenggara,2026-12-17,16100.0,0.0031,0.0031,0.019,0.0017,false
+Beras Kualitas Medium I,Sulawesi Utara,2026-12-17,16700.0,0.0,-0.0118,0.1208,0.0016,false
+Beras Kualitas Medium I,Sumatera Barat,2026-12-17,18850.0,0.008,0.0134,0.0272,0.0014,false
+Beras Kualitas Medium I,Sumatera Selatan,2026-12-17,16650.0,0.0,0.0,0.0639,0.0,false
+Beras Kualitas Medium I,Sumatera Utara,2026-12-17,15600.0,0.0,0.0,0.0263,0.0011,false
+Beras Kualitas Medium II,Aceh,2026-12-17,15200.0,0.0,0.0033,0.0305,0.0058,false
+Beras Kualitas Medium II,Bali,2026-12-17,16200.0,0.0031,0.0031,0.0351,0.0024,false
+Beras Kualitas Medium II,Banten,2026-12-17,16150.0,0.0,0.0189,0.1254,0.0017,false
+Beras Kualitas Medium II,Bengkulu,2026-12-17,17200.0,0.0118,0.0269,0.0852,0.0023,false
+Beras Kualitas Medium II,DI Yogyakarta,2026-12-17,14650.0,0.0103,0.0103,0.0353,0.0018,false
+Beras Kualitas Medium II,DKI Jakarta,2026-12-17,16300.0,0.0062,0.0062,0.0449,0.0008,false
+Beras Kualitas Medium II,Jambi,2026-12-17,17000.0,0.0,0.021,0.0794,0.0029,false
+Beras Kualitas Medium II,Jawa Barat,2026-12-17,15250.0,0.0,0.0,0.0554,0.0009,false
+Beras Kualitas Medium II,Jawa Tengah,2026-12-17,15300.0,0.0033,0.0066,0.0479,0.0038,false
+Beras Kualitas Medium II,Jawa Timur,2026-12-17,14900.0,0.0102,0.0102,0.0681,0.0021,false
+Beras Kualitas Medium II,Kalimantan Barat,2026-12-17,17100.0,0.0,0.0,0.0118,0.0043,false
+Beras Kualitas Medium II,Kalimantan Selatan,2026-12-17,23350.0,0.0,0.0,0.2622,0.0081,false
+Beras Kualitas Medium II,Kalimantan Tengah,2026-12-17,19200.0,0.0,0.0,0.0549,0.0043,false
+Beras Kualitas Medium II,Kalimantan Timur,2026-12-17,17000.0,0.018,0.018,0.0462,0.0098,false
+Beras Kualitas Medium II,Kalimantan Utara,2026-12-17,18150.0,0.0,0.0,0.0371,0.0067,false
+Beras Kualitas Medium II,Kepulauan Bangka Belitung,2026-12-17,16100.0,0.0,0.0158,0.0094,0.0031,false
+Beras Kualitas Medium II,Kepulauan Riau,2026-12-17,15650.0,-0.0126,-0.0126,0.0229,0.0034,false
+Beras Kualitas Medium II,Lampung,2026-12-17,16300.0,0.0031,0.0188,0.1203,0.0023,false
+Beras Kualitas Medium II,Maluku,2026-12-17,16850.0,0.006,0.006,0.009,0.0007,false
+Beras Kualitas Medium II,Maluku Utara,2026-12-17,17500.0,-0.0278,0.0,0.0294,0.008,false
+Beras Kualitas Medium II,Nusa Tenggara Barat,2026-12-17,13000.0,0.0,0.0,0.04,0.005,false
+Beras Kualitas Medium II,Nusa Tenggara Timur,2026-12-17,15250.0,0.0,0.0066,0.0167,0.0015,false
+Beras Kualitas Medium II,Papua,2026-12-17,19450.0,0.0,0.0,0.0291,0.0013,false
+Beras Kualitas Medium II,Papua Barat,2026-12-17,17300.0,0.0,0.0,0.0298,0.0,false
+Beras Kualitas Medium II,Riau,2026-12-17,17900.0,0.0142,0.0229,0.0783,0.0089,false
+Beras Kualitas Medium II,Semua Provinsi,2026-12-17,16650.0,0.006,0.0091,0.0538,0.0016,false
+Beras Kualitas Medium II,Sulawesi Barat,2026-12-17,14700.0,-0.0034,0.0068,0.0389,0.0048,false
+Beras Kualitas Medium II,Sulawesi Selatan,2026-12-17,14800.0,0.0068,0.0068,0.0314,0.0027,false
+Beras Kualitas Medium II,Sulawesi Tengah,2026-12-17,16250.0,0.0484,0.0,0.0484,0.0117,false
+Beras Kualitas Medium II,Sulawesi Tenggara,2026-12-17,15900.0,0.0032,0.0032,0.0225,0.0013,false
+Beras Kualitas Medium II,Sulawesi Utara,2026-12-17,17000.0,0.0,-0.0058,0.1148,0.0016,false
+Beras Kualitas Medium II,Sumatera Barat,2026-12-17,18600.0,0.0081,0.0081,0.022,0.0016,false
+Beras Kualitas Medium II,Sumatera Selatan,2026-12-17,16900.0,0.0,0.0,0.0464,0.0,false
+Beras Kualitas Medium II,Sumatera Utara,2026-12-17,15900.0,0.0,0.0,0.0095,0.0005,false
+Beras Kualitas Super I,Aceh,2026-12-17,16350.0,-0.003,-0.003,0.0381,0.0049,false
+Beras Kualitas Super I,Bali,2026-12-17,16800.0,0.006,0.009,0.0633,0.0015,false
+Beras Kualitas Super I,Banten,2026-12-17,18500.0,0.0,0.0082,0.0819,0.0016,false
+Beras Kualitas Super I,Bengkulu,2026-12-17,18450.0,0.0082,0.025,0.1567,0.0014,false
+Beras Kualitas Super I,DI Yogyakarta,2026-12-17,17150.0,0.0148,0.0148,0.0719,0.0018,false
+Beras Kualitas Super I,DKI Jakarta,2026-12-17,21500.0,0.0,0.0,0.0997,0.0009,false
+Beras Kualitas Super I,Gorontalo,2026-12-17,17150.0,0.0,0.0,0.0854,0.0027,false
+Beras Kualitas Super I,Jambi,2026-12-17,18650.0,0.0,0.0027,0.0537,0.0023,false
+Beras Kualitas Super I,Jawa Barat,2026-12-17,17500.0,0.0029,0.0029,0.0574,0.0019,false
+Beras Kualitas Super I,Jawa Tengah,2026-12-17,17700.0,0.0028,0.0028,0.0504,0.0036,false
+Beras Kualitas Super I,Jawa Timur,2026-12-17,16600.0,0.0091,0.0091,0.0607,0.0014,false
+Beras Kualitas Super I,Kalimantan Barat,2026-12-17,18700.0,0.0,0.0,0.0247,0.0049,false
+Beras Kualitas Super I,Kalimantan Selatan,2026-12-17,19700.0,0.0,0.0,0.0,0.0037,false
+Beras Kualitas Super I,Kalimantan Tengah,2026-12-17,27400.0,0.0,0.0092,0.3366,0.0071,false
+Beras Kualitas Super I,Kalimantan Timur,2026-12-17,18750.0,0.0054,0.0446,0.0901,0.02,false
+Beras Kualitas Super I,Kalimantan Utara,2026-12-17,17500.0,0.0,0.0,-0.0223,0.0054,false
+Beras Kualitas Super I,Kepulauan Bangka Belitung,2026-12-17,17350.0,0.0029,0.0029,0.0844,0.0038,false
+Beras Kualitas Super I,Kepulauan Riau,2026-12-17,17500.0,0.0511,0.0511,0.0324,0.0123,false
+Beras Kualitas Super I,Lampung,2026-12-17,17200.0,0.0029,0.0238,0.1279,0.0029,false
+Beras Kualitas Super I,Maluku,2026-12-17,18000.0,-0.0526,-0.0526,-0.0217,0.0073,false
+Beras Kualitas Super I,Maluku Utara,2026-12-17,19750.0,-0.0125,0.0,0.0533,0.0032,false
+Beras Kualitas Super I,Nusa Tenggara Barat,2026-12-17,16150.0,0.0,0.0125,0.059,0.0025,false
+Beras Kualitas Super I,Nusa Tenggara Timur,2026-12-17,17000.0,0.0,0.0429,0.0494,0.0043,false
+Beras Kualitas Super I,Papua,2026-12-17,20950.0,0.0,0.0,0.0554,0.0007,false
+Beras Kualitas Super I,Papua Barat,2026-12-17,19250.0,0.0,0.0132,0.0349,0.0015,false
+Beras Kualitas Super I,Riau,2026-12-17,18800.0,-0.0027,0.0,0.0474,0.0041,false
+Beras Kualitas Super I,Semua Provinsi,2026-12-17,18050.0,-0.0055,0.0,0.0556,0.0019,false
+Beras Kualitas Super I,Sulawesi Barat,2026-12-17,15600.0,0.0,0.0032,0.0163,0.0007,false
+Beras Kualitas Super I,Sulawesi Selatan,2026-12-17,15600.0,0.0065,0.0065,0.0331,0.0035,false
+Beras Kualitas Super I,Sulawesi Tengah,2026-12-17,17000.0,0.0,0.0,0.0303,0.0028,false
+Beras Kualitas Super I,Sulawesi Tenggara,2026-12-17,16750.0,0.0,0.0,0.009,0.0005,false
+Beras Kualitas Super I,Sulawesi Utara,2026-12-17,17800.0,0.0,-0.0056,0.116,0.002,false
+Beras Kualitas Super I,Sumatera Barat,2026-12-17,19350.0,0.0104,0.0104,0.0211,0.0011,false
+Beras Kualitas Super I,Sumatera Selatan,2026-12-17,18000.0,0.0,0.0,0.0778,0.0,false
+Beras Kualitas Super I,Sumatera Utara,2026-12-17,16650.0,0.0,0.006,0.0183,0.001,false
+Beras Kualitas Super II,Aceh,2026-12-17,15950.0,0.0,0.0,0.0493,0.0016,false
+Beras Kualitas Super II,Bali,2026-12-17,16750.0,0.006,0.0152,0.0841,0.0185,false
+Beras Kualitas Super II,Banten,2026-12-17,17850.0,0.0113,0.0113,0.0985,0.0019,false
+Beras Kualitas Super II,Bengkulu,2026-12-17,18000.0,0.0084,0.0345,0.1146,0.002,false
+Beras Kualitas Super II,DI Yogyakarta,2026-12-17,15750.0,0.0,0.0,0.05,0.0,false
+Beras Kualitas Super II,DKI Jakarta,2026-12-17,17850.0,0.0,0.0,0.02,0.0004,false
+Beras Kualitas Super II,Jambi,2026-12-17,18650.0,0.0,0.0247,0.0812,0.0034,false
+Beras Kualitas Super II,Jawa Barat,2026-12-17,16500.0,0.0,0.003,0.051,0.0017,false
+Beras Kualitas Super II,Jawa Tengah,2026-12-17,16600.0,0.003,0.003,0.054,0.0023,false
+Beras Kualitas Super II,Jawa Timur,2026-12-17,16300.0,0.0124,0.0156,0.0654,0.0014,false
+Beras Kualitas Super II,Kalimantan Barat,2026-12-17,18400.0,0.0,0.0,0.0308,0.0042,false
+Beras Kualitas Super II,Kalimantan Selatan,2026-12-17,20050.0,0.0,0.0,0.0,0.005,false
+Beras Kualitas Super II,Kalimantan Tengah,2026-12-17,22900.0,0.0,0.0178,0.2617,0.0054,false
+Beras Kualitas Super II,Kalimantan Timur,2026-12-17,18000.0,0.0315,0.0345,0.1009,0.0123,false
+Beras Kualitas Super II,Kalimantan Utara,2026-12-17,17650.0,0.0,0.0,0.0086,0.0041,false
+Beras Kualitas Super II,Kepulauan Bangka Belitung,2026-12-17,17350.0,0.0058,0.0087,0.0776,0.0025,false
+Beras Kualitas Super II,Kepulauan Riau,2026-12-17,17000.0,0.0366,0.0366,0.0726,0.0072,false
+Beras Kualitas Super II,Lampung,2026-12-17,17250.0,0.0088,0.0268,0.1311,0.002,false
+Beras Kualitas Super II,Maluku,2026-12-17,20000.0,0.0,0.0025,0.0582,0.0017,false
+Beras Kualitas Super II,Maluku Utara,2026-12-17,18750.0,-0.0132,0.0,0.0274,0.0033,false
+Beras Kualitas Super II,Nusa Tenggara Barat,2026-12-17,14950.0,0.0,0.0205,0.0755,0.0036,false
+Beras Kualitas Super II,Nusa Tenggara Timur,2026-12-17,16900.0,0.0,0.053,0.0629,0.0047,false
+Beras Kualitas Super II,Papua,2026-12-17,20700.0,0.0024,0.0147,0.0428,0.0019,false
+Beras Kualitas Super II,Papua Barat,2026-12-17,18750.0,0.0,0.0,0.0504,0.0007,false
+Beras Kualitas Super II,Riau,2026-12-17,18800.0,0.0162,0.0217,0.0899,0.0117,false
+Beras Kualitas Super II,Semua Provinsi,2026-12-17,17650.0,0.0028,0.0115,0.0601,0.0019,false
+Beras Kualitas Super II,Sulawesi Barat,2026-12-17,15650.0,0.0,0.0032,0.0162,0.0007,false
+Beras Kualitas Super II,Sulawesi Selatan,2026-12-17,15450.0,0.0,0.0,0.0334,0.0013,false
+Beras Kualitas Super II,Sulawesi Tengah,2026-12-17,17150.0,0.0,0.0,0.0239,0.0042,false
+Beras Kualitas Super II,Sulawesi Tenggara,2026-12-17,16650.0,0.0091,0.0091,0.0439,0.0015,false
+Beras Kualitas Super II,Sulawesi Utara,2026-12-17,17450.0,0.0,-0.0085,0.1115,0.0019,false
+Beras Kualitas Super II,Sumatera Barat,2026-12-17,19050.0,0.0079,0.0133,0.0187,0.0012,false
+Beras Kualitas Super II,Sumatera Selatan,2026-12-17,16900.0,0.0,0.0,0.0464,0.0,false
+Beras Kualitas Super II,Sumatera Utara,2026-12-17,16950.0,0.0,0.003,0.0273,0.0009,false
+Cabai Merah Besar,Aceh,2026-12-17,42000.0,0.0,0.0,0.05,0.0,false
+Cabai Merah Besar,Bali,2026-12-17,49800.0,0.321,0.2388,0.1704,0.0437,true
+Cabai Merah Besar,Banten,2026-12-17,65150.0,0.1233,0.2565,0.1311,0.0198,true
+Cabai Merah Besar,Bengkulu,2026-12-17,87500.0,0.1667,0.2727,0.2839,0.0481,true
+Cabai Merah Besar,DI Yogyakarta,2026-12-17,90000.0,0.44,0.8,0.3846,0.0525,true
+Cabai Merah Besar,DKI Jakarta,2026-12-17,75850.0,0.1287,0.2384,0.1484,0.0329,true
+Cabai Merah Besar,Jambi,2026-12-17,88150.0,0.1753,0.3582,0.3667,0.0693,true
+Cabai Merah Besar,Jawa Barat,2026-12-17,81700.0,0.3526,0.6356,0.495,0.0348,true
+Cabai Merah Besar,Jawa Tengah,2026-12-17,73150.0,0.3933,0.5681,0.3737,0.0341,true
+Cabai Merah Besar,Jawa Timur,2026-12-17,64650.0,0.5635,0.8419,0.4727,0.0482,true
+Cabai Merah Besar,Kalimantan Barat,2026-12-17,58950.0,-0.0811,-0.1773,-0.0415,0.0345,false
+Cabai Merah Besar,Kalimantan Selatan,2026-12-17,71250.0,0.1328,0.0556,0.1557,0.0329,true
+Cabai Merah Besar,Kalimantan Tengah,2026-12-17,97500.0,0.0467,0.0,-0.093,0.0247,false
+Cabai Merah Besar,Kalimantan Timur,2026-12-17,62500.0,0.0,-0.1331,-0.0064,0.0639,false
+Cabai Merah Besar,Kalimantan Utara,2026-12-17,79600.0,0.0613,-0.0944,0.4304,0.0322,false
+Cabai Merah Besar,Kepulauan Bangka Belitung,2026-12-17,50000.0,0.0,0.0,0.0,,false
+Cabai Merah Besar,Lampung,2026-12-17,90000.0,0.2,0.403,0.3255,0.0282,true
+Cabai Merah Besar,Maluku,2026-12-17,45000.0,0.0,0.0,0.125,,false
+Cabai Merah Besar,Maluku Utara,2026-12-17,145000.0,0.1154,-0.0333,2.625,0.0374,true
+Cabai Merah Besar,Nusa Tenggara Barat,2026-12-17,59650.0,0.2453,0.5178,0.4068,0.0381,true
+Cabai Merah Besar,Nusa Tenggara Timur,2026-12-17,60850.0,0.1237,0.1873,0.2073,0.0332,true
+Cabai Merah Besar,Papua,2026-12-17,99000.0,-0.0426,-0.0341,0.2774,0.021,false
+Cabai Merah Besar,Papua Barat,2026-12-17,85000.0,0.0,0.0303,0.3878,0.0538,false
+Cabai Merah Besar,Riau,2026-12-17,90900.0,0.0527,0.1631,0.4463,0.0469,false
+Cabai Merah Besar,Semua Provinsi,2026-12-17,74950.0,0.1382,0.1313,0.3277,0.0169,true
+Cabai Merah Besar,Sulawesi Barat,2026-12-17,51250.0,0.1178,-0.0985,0.3795,0.0369,true
+Cabai Merah Besar,Sulawesi Selatan,2026-12-17,44850.0,0.2669,-0.0958,0.3737,0.0546,true
+Cabai Merah Besar,Sulawesi Tengah,2026-12-17,60850.0,0.238,-0.2726,0.5251,0.06,true
+Cabai Merah Besar,Sulawesi Tenggara,2026-12-17,67500.0,0.2,0.2408,0.4019,0.0365,true
+Cabai Merah Besar,Sulawesi Utara,2026-12-17,30000.0,0.0,0.0,0.0,,false
+Cabai Merah Besar,Sumatera Selatan,2026-12-17,81750.0,0.0124,0.172,0.0792,0.0443,false
+Cabai Merah Keriting,Aceh,2026-12-17,79250.0,0.0483,0.1241,1.0321,0.0346,false
+Cabai Merah Keriting,Bali,2026-12-17,63150.0,0.2017,0.2643,0.1684,0.0242,true
+Cabai Merah Keriting,Banten,2026-12-17,90350.0,0.3485,0.4195,0.6163,0.0299,true
+Cabai Merah Keriting,Bengkulu,2026-12-17,96250.0,0.2107,0.2419,0.3203,0.0443,true
+Cabai Merah Keriting,DI Yogyakarta,2026-12-17,87500.0,0.2727,0.4644,0.3725,0.058,true
+Cabai Merah Keriting,DKI Jakarta,2026-12-17,103650.0,0.3523,0.4661,0.6799,0.0427,true
+Cabai Merah Keriting,Gorontalo,2026-12-17,111250.0,0.0471,-0.0729,1.7234,0.0372,false
+Cabai Merah Keriting,Jambi,2026-12-17,88150.0,0.2134,0.4048,0.3882,0.073,true
+Cabai Merah Keriting,Jawa Barat,2026-12-17,89800.0,0.2086,0.2856,0.4175,0.0291,true
+Cabai Merah Keriting,Jawa Tengah,2026-12-17,84750.0,0.3018,0.5134,0.4855,0.0373,true
+Cabai Merah Keriting,Jawa Timur,2026-12-17,71250.0,0.2087,0.4026,0.2599,0.0319,true
+Cabai Merah Keriting,Kalimantan Barat,2026-12-17,64700.0,-0.0919,-0.5048,-0.1239,0.0685,false
+Cabai Merah Keriting,Kalimantan Selatan,2026-12-17,100000.0,0.0858,0.1161,0.6327,0.0309,false
+Cabai Merah Keriting,Kalimantan Tengah,2026-12-17,110000.0,0.0864,0.1352,0.0795,0.0283,false
+Cabai Merah Keriting,Kalimantan Timur,2026-12-17,80000.0,0.0323,-0.1194,0.3525,0.0615,false
+Cabai Merah Keriting,Kalimantan Utara,2026-12-17,92900.0,0.0878,-0.071,0.564,0.0275,false
+Cabai Merah Keriting,Kepulauan Bangka Belitung,2026-12-17,116250.0,0.2173,0.3439,0.3922,0.0525,true
+Cabai Merah Keriting,Kepulauan Riau,2026-12-17,107750.0,0.1131,0.1932,0.2812,0.0329,true
+Cabai Merah Keriting,Lampung,2026-12-17,97250.0,0.2754,0.5101,0.5255,0.0458,true
+Cabai Merah Keriting,Maluku,2026-12-17,114400.0,-0.0159,0.0642,0.71,0.0224,false
+Cabai Merah Keriting,Maluku Utara,2026-12-17,170000.0,0.0,0.0,1.4286,0.0885,false
+Cabai Merah Keriting,Nusa Tenggara Barat,2026-12-17,72000.0,0.2654,0.4343,0.3967,0.0317,true
+Cabai Merah Keriting,Nusa Tenggara Timur,2026-12-17,62500.0,0.0711,0.1033,0.25,0.026,false
+Cabai Merah Keriting,Papua,2026-12-17,118500.0,0.0614,-0.1073,0.6632,0.0239,false
+Cabai Merah Keriting,Papua Barat,2026-12-17,79400.0,-0.1531,0.0413,0.0413,0.0511,true
+Cabai Merah Keriting,Riau,2026-12-17,108400.0,0.0581,0.1625,0.17,0.0382,false
+Cabai Merah Keriting,Semua Provinsi,2026-12-17,91450.0,0.1311,0.0874,0.4679,0.0185,true
+Cabai Merah Keriting,Sulawesi Barat,2026-12-17,68350.0,0.038,-0.1276,0.7869,0.0301,false
+Cabai Merah Keriting,Sulawesi Selatan,2026-12-17,68750.0,0.1653,-0.0517,0.7405,0.04,true
+Cabai Merah Keriting,Sulawesi Tengah,2026-12-17,73750.0,0.1569,-0.2237,0.7879,0.0424,true
+Cabai Merah Keriting,Sulawesi Tenggara,2026-12-17,86900.0,0.0146,0.112,0.7157,0.0322,false
+Cabai Merah Keriting,Sulawesi Utara,2026-12-17,111250.0,-0.0111,-0.022,2.784,0.0309,false
+Cabai Merah Keriting,Sumatera Barat,2026-12-17,94400.0,0.0637,0.1456,0.2003,0.0253,false
+Cabai Merah Keriting,Sumatera Selatan,2026-12-17,87150.0,-0.0057,0.1187,-0.0235,0.0424,false
+Cabai Merah Keriting,Sumatera Utara,2026-12-17,71900.0,-0.0096,-0.0264,0.2526,0.041,false
+Cabai Rawit Hijau,Aceh,2026-12-17,64750.0,0.0528,-0.0077,0.0427,0.0227,false
+Cabai Rawit Hijau,Bali,2026-12-17,52650.0,-0.0339,-0.015,-0.0883,0.019,false
+Cabai Rawit Hijau,Banten,2026-12-17,49850.0,-0.0478,-0.1154,-0.2707,0.0197,false
+Cabai Rawit Hijau,Bengkulu,2026-12-17,63750.0,-0.0556,0.0,0.101,0.0307,false
+Cabai Rawit Hijau,DI Yogyakarta,2026-12-17,58000.0,-0.0333,0.022,-0.1407,0.0277,false
+Cabai Rawit Hijau,DKI Jakarta,2026-12-17,60300.0,0.029,0.0433,-0.1706,0.023,false
+Cabai Rawit Hijau,Gorontalo,2026-12-17,35000.0,0.0,0.0,0.0,,false
+Cabai Rawit Hijau,Jambi,2026-12-17,52000.0,-0.0901,-0.1333,-0.2285,0.0441,false
+Cabai Rawit Hijau,Jawa Barat,2026-12-17,50500.0,-0.0059,-0.0631,-0.2314,0.0149,false
+Cabai Rawit Hijau,Jawa Tengah,2026-12-17,51550.0,-0.0246,-0.0593,0.1637,0.0132,false
+Cabai Rawit Hijau,Jawa Timur,2026-12-17,42650.0,-0.0058,-0.048,0.0623,0.021,false
+Cabai Rawit Hijau,Kalimantan Barat,2026-12-17,79850.0,-0.0262,-0.1191,0.0946,0.0352,false
+Cabai Rawit Hijau,Kalimantan Selatan,2026-12-17,58350.0,0.0776,0.1872,0.6483,0.0467,false
+Cabai Rawit Hijau,Kalimantan Tengah,2026-12-17,71900.0,-0.0171,-0.057,0.3854,0.0219,false
+Cabai Rawit Hijau,Kalimantan Timur,2026-12-17,63750.0,-0.1356,-0.1816,0.1591,0.0444,true
+Cabai Rawit Hijau,Kalimantan Utara,2026-12-17,79600.0,0.016,-0.0203,-0.1031,0.0394,false
+Cabai Rawit Hijau,Kepulauan Bangka Belitung,2026-12-17,69250.0,0.0073,0.0014,-0.0661,0.0143,false
+Cabai Rawit Hijau,Kepulauan Riau,2026-12-17,76750.0,0.0521,0.0608,-0.0965,0.0226,false
+Cabai Rawit Hijau,Lampung,2026-12-17,56250.0,0.0,-0.053,-0.0816,0.0256,false
+Cabai Rawit Hijau,Maluku,2026-12-17,90000.0,0.0,0.0,0.8947,0.0497,false
+Cabai Rawit Hijau,Maluku Utara,2026-12-17,165000.0,0.2692,0.1,0.7368,0.0374,true
+Cabai Rawit Hijau,Nusa Tenggara Barat,2026-12-17,40400.0,0.1023,0.1461,0.2431,0.0224,true
+Cabai Rawit Hijau,Nusa Tenggara Timur,2026-12-17,63750.0,0.1333,0.1591,0.4571,0.0303,true
+Cabai Rawit Hijau,Papua,2026-12-17,85650.0,0.0018,-0.0239,0.418,0.0217,false
+Cabai Rawit Hijau,Papua Barat,2026-12-17,50000.0,0.0,0.0,0.1111,,false
+Cabai Rawit Hijau,Riau,2026-12-17,66000.0,0.0053,-0.1129,-0.2294,0.0225,false
+Cabai Rawit Hijau,Semua Provinsi,2026-12-17,76200.0,0.0389,0.0214,0.2492,0.0106,false
+Cabai Rawit Hijau,Sulawesi Barat,2026-12-17,100000.0,0.194,0.2763,1.4242,0.0298,true
+Cabai Rawit Hijau,Sulawesi Selatan,2026-12-17,56000.0,0.0304,0.1546,0.908,0.0289,false
+Cabai Rawit Hijau,Sulawesi Tengah,2026-12-17,179400.0,0.0553,0.181,1.8982,0.0293,false
+Cabai Rawit Hijau,Sulawesi Tenggara,2026-12-17,160000.0,0.1429,0.2929,1.4372,0.033,true
+Cabai Rawit Hijau,Sulawesi Utara,2026-12-17,117500.0,0.0,-0.2167,2.0323,0.0589,false
+Cabai Rawit Hijau,Sumatera Barat,2026-12-17,58750.0,-0.0353,-0.1085,-0.1684,0.0284,false
+Cabai Rawit Hijau,Sumatera Selatan,2026-12-17,79650.0,-0.0421,0.0889,0.1179,0.0385,false
+Cabai Rawit Hijau,Sumatera Utara,2026-12-17,58550.0,0.0326,-0.0274,-0.2672,0.0298,false
+Cabai Rawit Merah,Aceh,2026-12-17,45000.0,0.0,0.0,0.0,,false
+Cabai Rawit Merah,Bali,2026-12-17,76050.0,0.0053,0.1646,0.0446,0.0394,false
+Cabai Rawit Merah,Banten,2026-12-17,82750.0,-0.003,0.0657,0.0141,0.023,false
+Cabai Rawit Merah,Bengkulu,2026-12-17,78750.0,0.0,0.0161,0.5813,0.0232,false
+Cabai Rawit Merah,DI Yogyakarta,2026-12-17,80000.0,0.0323,0.194,0.0959,0.0229,false
+Cabai Rawit Merah,DKI Jakarta,2026-12-17,91150.0,-0.0173,0.1634,-0.0033,0.0311,false
+Cabai Rawit Merah,Gorontalo,2026-12-17,173150.0,0.0655,0.1991,1.9674,0.0377,false
+Cabai Rawit Merah,Jambi,2026-12-17,76400.0,0.0086,-0.0654,-0.1193,0.0515,false
+Cabai Rawit Merah,Jawa Barat,2026-12-17,87050.0,0.0688,0.1568,0.0158,0.0168,false
+Cabai Rawit Merah,Jawa Tengah,2026-12-17,74800.0,-0.0013,0.1164,0.1057,0.0262,false
+Cabai Rawit Merah,Jawa Timur,2026-12-17,68400.0,-0.0539,0.0515,0.1213,0.0371,false
+Cabai Rawit Merah,Kalimantan Barat,2026-12-17,89850.0,-0.0441,-0.1255,0.0722,0.0306,false
+Cabai Rawit Merah,Kalimantan Selatan,2026-12-17,113750.0,-0.147,0.1006,0.6545,0.0442,true
+Cabai Rawit Merah,Kalimantan Tengah,2026-12-17,114400.0,-0.0264,0.0895,0.2448,0.0241,false
+Cabai Rawit Merah,Kalimantan Timur,2026-12-17,97500.0,0.0785,0.1017,0.3761,0.0333,false
+Cabai Rawit Merah,Kalimantan Utara,2026-12-17,130850.0,0.1056,0.1852,0.5171,0.0319,true
+Cabai Rawit Merah,Kepulauan Bangka Belitung,2026-12-17,108150.0,0.0485,0.2152,0.0745,0.0358,false
+Cabai Rawit Merah,Kepulauan Riau,2026-12-17,80850.0,0.0948,-0.0392,,0.0281,false
+Cabai Rawit Merah,Lampung,2026-12-17,75650.0,0.0202,0.1419,0.0618,0.0165,false
+Cabai Rawit Merah,Maluku,2026-12-17,148750.0,0.0,0.0721,0.2796,0.0488,false
+Cabai Rawit Merah,Maluku Utara,2026-12-17,190000.0,0.0,-0.05,1.0,0.0598,false
+Cabai Rawit Merah,Nusa Tenggara Barat,2026-12-17,66450.0,0.0076,0.2049,0.0424,0.0313,false
+Cabai Rawit Merah,Nusa Tenggara Timur,2026-12-17,115000.0,0.3872,0.84,1.1926,0.0483,true
+Cabai Rawit Merah,Papua,2026-12-17,152250.0,0.0133,-0.0146,0.4163,0.0211,false
+Cabai Rawit Merah,Papua Barat,2026-12-17,116900.0,-0.0648,-0.0258,-0.2141,0.0734,false
+Cabai Rawit Merah,Riau,2026-12-17,72500.0,0.0175,-0.0621,-0.0621,0.0238,false
+Cabai Rawit Merah,Semua Provinsi,2026-12-17,109300.0,0.0674,0.1326,0.4121,0.0159,false
+Cabai Rawit Merah,Sulawesi Barat,2026-12-17,120850.0,0.1113,0.3302,1.613,0.0286,true
+Cabai Rawit Merah,Sulawesi Selatan,2026-12-17,126900.0,0.175,0.4503,1.246,0.0401,true
+Cabai Rawit Merah,Sulawesi Tengah,2026-12-17,181250.0,0.1983,0.2338,1.9,0.0324,true
+Cabai Rawit Merah,Sulawesi Tenggara,2026-12-17,172500.0,0.0698,0.2321,1.5556,0.0332,false
+Cabai Rawit Merah,Sulawesi Utara,2026-12-17,147500.0,-0.1806,0.1346,1.8284,0.0963,true
+Cabai Rawit Merah,Sumatera Selatan,2026-12-17,80500.0,-0.0301,-0.0213,-0.0242,0.0316,false
+Cabai Rawit Merah,Sumatera Utara,2026-12-17,59750.0,0.0275,0.1189,-0.1483,0.0617,false
+Daging Ayam Ras Segar,Aceh,2026-12-17,34450.0,0.0117,0.0377,-0.1333,0.0138,false
+Daging Ayam Ras Segar,Bali,2026-12-17,43050.0,0.0436,0.059,0.0311,0.0071,false
+Daging Ayam Ras Segar,Banten,2026-12-17,41850.0,0.0436,0.0828,-0.0346,0.0107,false
+Daging Ayam Ras Segar,Bengkulu,2026-12-17,38000.0,0.0629,0.1176,-0.0843,0.017,false
+Daging Ayam Ras Segar,DI Yogyakarta,2026-12-17,40500.0,0.0385,0.125,0.0253,0.019,false
+Daging Ayam Ras Segar,DKI Jakarta,2026-12-17,39850.0,0.0089,0.0391,-0.1085,0.0079,false
+Daging Ayam Ras Segar,Gorontalo,2026-12-17,37150.0,0.0305,0.0262,-0.0159,0.0224,false
+Daging Ayam Ras Segar,Jambi,2026-12-17,39250.0,0.0551,0.1647,0.0103,0.0152,false
+Daging Ayam Ras Segar,Jawa Barat,2026-12-17,40050.0,0.0204,0.1033,-0.0291,0.0094,false
+Daging Ayam Ras Segar,Jawa Tengah,2026-12-17,39900.0,0.0179,0.0872,0.0088,0.0114,false
+Daging Ayam Ras Segar,Jawa Timur,2026-12-17,38800.0,0.036,0.0914,0.0144,0.0171,false
+Daging Ayam Ras Segar,Kalimantan Barat,2026-12-17,36850.0,0.0194,0.0152,0.0308,0.0133,false
+Daging Ayam Ras Segar,Kalimantan Selatan,2026-12-17,46000.0,0.0077,0.055,0.0698,0.0107,false
+Daging Ayam Ras Segar,Kalimantan Tengah,2026-12-17,44150.0,0.0376,0.1321,0.1277,0.0165,false
+Daging Ayam Ras Segar,Kalimantan Timur,2026-12-17,41700.0,0.0761,0.1503,0.112,0.0386,false
+Daging Ayam Ras Segar,Kalimantan Utara,2026-12-17,49650.0,0.0153,0.07,0.0972,0.0093,false
+Daging Ayam Ras Segar,Kepulauan Bangka Belitung,2026-12-17,43900.0,0.0034,0.0934,0.0604,0.0196,false
+Daging Ayam Ras Segar,Kepulauan Riau,2026-12-17,43750.0,0.0282,0.0429,-0.0245,0.0153,false
+Daging Ayam Ras Segar,Lampung,2026-12-17,37500.0,0.0246,0.0965,0.0475,0.0116,false
+Daging Ayam Ras Segar,Maluku,2026-12-17,48550.0,0.0,0.0052,0.1135,0.0062,false
+Daging Ayam Ras Segar,Maluku Utara,2026-12-17,45000.0,0.0,0.0,-0.0055,0.0025,false
+Daging Ayam Ras Segar,Nusa Tenggara Barat,2026-12-17,40000.0,0.0403,0.0681,-0.0588,0.0124,false
+Daging Ayam Ras Segar,Nusa Tenggara Timur,2026-12-17,46000.0,-0.0356,-0.0873,-0.0989,0.021,false
+Daging Ayam Ras Segar,Papua,2026-12-17,50450.0,0.001,-0.0175,0.0791,0.0027,false
+Daging Ayam Ras Segar,Papua Barat,2026-12-17,50550.0,0.0233,0.012,-0.2282,0.0284,false
+Daging Ayam Ras Segar,Riau,2026-12-17,31200.0,0.0685,0.1163,-0.085,0.0179,false
+Daging Ayam Ras Segar,Semua Provinsi,2026-12-17,40800.0,0.0251,0.0543,-0.0228,0.0049,false
+Daging Ayam Ras Segar,Sulawesi Barat,2026-12-17,29600.0,0.0034,-0.0588,-0.0067,0.0074,false
+Daging Ayam Ras Segar,Sulawesi Selatan,2026-12-17,29050.0,0.0357,0.0193,-0.1468,0.0125,false
+Daging Ayam Ras Segar,Sulawesi Tengah,2026-12-17,32300.0,-0.0315,-0.0031,-0.1621,0.0179,false
+Daging Ayam Ras Segar,Sulawesi Tenggara,2026-12-17,35650.0,0.0244,0.0706,-0.0728,0.0194,false
+Daging Ayam Ras Segar,Sulawesi Utara,2026-12-17,41000.0,0.0149,0.0123,-0.0949,0.0071,false
+Daging Ayam Ras Segar,Sumatera Barat,2026-12-17,50700.0,0.0379,0.0411,-0.0259,0.0068,false
+Daging Ayam Ras Segar,Sumatera Selatan,2026-12-17,37000.0,0.0526,0.0835,-0.0452,0.0194,false
+Daging Ayam Ras Segar,Sumatera Utara,2026-12-17,42150.0,0.0472,0.0524,-0.0592,0.0091,false
+Daging Sapi Kualitas 1,Aceh,2026-12-17,170000.0,0.0,0.0,0.1086,0.0659,false
+Daging Sapi Kualitas 1,Bali,2026-12-17,149500.0,0.0,0.0278,0.0679,0.0035,false
+Daging Sapi Kualitas 1,Banten,2026-12-17,153350.0,0.0112,0.0112,0.1153,0.0024,false
+Daging Sapi Kualitas 1,Bengkulu,2026-12-17,160000.0,0.0,0.0,0.1743,0.0,false
+Daging Sapi Kualitas 1,DI Yogyakarta,2026-12-17,163750.0,0.0077,0.0077,0.1293,0.001,false
+Daging Sapi Kualitas 1,DKI Jakarta,2026-12-17,155950.0,0.0,0.0,0.101,0.0013,false
+Daging Sapi Kualitas 1,Gorontalo,2026-12-17,151250.0,-0.0082,0.0083,0.1101,0.0079,false
+Daging Sapi Kualitas 1,Jambi,2026-12-17,156250.0,0.0,0.0,0.1364,0.001,false
+Daging Sapi Kualitas 1,Jawa Barat,2026-12-17,157650.0,0.0,0.0,0.0998,0.0033,false
+Daging Sapi Kualitas 1,Jawa Tengah,2026-12-17,152200.0,0.0007,0.0007,0.1469,0.0016,false
+Daging Sapi Kualitas 1,Jawa Timur,2026-12-17,148850.0,0.002,0.0126,0.1472,0.003,false
+Daging Sapi Kualitas 1,Kalimantan Barat,2026-12-17,161250.0,0.0,0.0025,0.0238,0.0009,false
+Daging Sapi Kualitas 1,Kalimantan Selatan,2026-12-17,172900.0,0.0,0.0,0.0375,0.0029,false
+Daging Sapi Kualitas 1,Kalimantan Tengah,2026-12-17,160000.0,0.0,0.0,0.0159,0.0028,false
+Daging Sapi Kualitas 1,Kalimantan Timur,2026-12-17,170000.0,0.0125,0.0125,0.0517,0.0061,false
+Daging Sapi Kualitas 1,Kalimantan Utara,2026-12-17,159150.0,0.0,0.0,0.061,0.0289,false
+Daging Sapi Kualitas 1,Kepulauan Bangka Belitung,2026-12-17,160000.0,0.0,0.0,0.1276,0.0118,false
+Daging Sapi Kualitas 1,Kepulauan Riau,2026-12-17,137500.0,0.0524,0.0524,0.1638,0.0113,false
+Daging Sapi Kualitas 1,Lampung,2026-12-17,144400.0,0.0,0.0,0.1002,0.0,false
+Daging Sapi Kualitas 1,Maluku,2026-12-17,151250.0,0.0,0.0614,0.0708,0.0126,false
+Daging Sapi Kualitas 1,Maluku Utara,2026-12-17,150000.0,0.0,0.0,0.0345,0.0,false
+Daging Sapi Kualitas 1,Nusa Tenggara Barat,2026-12-17,136250.0,0.0,0.0,0.0792,0.0013,false
+Daging Sapi Kualitas 1,Nusa Tenggara Timur,2026-12-17,123350.0,0.014,0.014,0.0422,0.0017,false
+Daging Sapi Kualitas 1,Papua,2026-12-17,163650.0,0.0015,0.0046,0.0381,0.0009,false
+Daging Sapi Kualitas 1,Papua Barat,2026-12-17,175000.0,0.0,0.0294,0.1667,0.0037,false
+Daging Sapi Kualitas 1,Riau,2026-12-17,151650.0,0.0,0.0,0.0672,0.0059,false
+Daging Sapi Kualitas 1,Semua Provinsi,2026-12-17,153600.0,0.0042,0.0069,0.0878,0.0028,false
+Daging Sapi Kualitas 1,Sulawesi Barat,2026-12-17,141650.0,0.0,0.0,0.1036,0.0015,false
+Daging Sapi Kualitas 1,Sulawesi Selatan,2026-12-17,139250.0,0.0,0.0146,0.0922,0.0026,false
+Daging Sapi Kualitas 1,Sulawesi Tengah,2026-12-17,149400.0,0.0768,0.0,0.0393,0.018,false
+Daging Sapi Kualitas 1,Sulawesi Tenggara,2026-12-17,141900.0,0.0,0.0046,0.0227,0.0017,false
+Daging Sapi Kualitas 1,Sulawesi Utara,2026-12-17,155000.0,0.0,0.0,0.1273,0.001,false
+Daging Sapi Kualitas 1,Sumatera Barat,2026-12-17,160000.0,0.0,0.0,0.0847,0.0,false
+Daging Sapi Kualitas 1,Sumatera Selatan,2026-12-17,151250.0,0.0,0.0,0.0614,0.0015,false
+Daging Sapi Kualitas 1,Sumatera Utara,2026-12-17,150650.0,0.0,-0.002,0.1065,0.0019,false
+Daging Sapi Kualitas 2,Aceh,2026-12-17,135000.0,0.0,0.0,0.125,0.0095,false
+Daging Sapi Kualitas 2,Bali,2026-12-17,136950.0,0.0,0.0278,0.0559,0.0035,false
+Daging Sapi Kualitas 2,Banten,2026-12-17,145000.0,0.0,0.0,0.1048,0.0014,false
+Daging Sapi Kualitas 2,Bengkulu,2026-12-17,150000.0,0.0,0.0,0.1058,0.0,false
+Daging Sapi Kualitas 2,DI Yogyakarta,2026-12-17,157500.0,0.008,0.008,0.1455,0.001,false
+Daging Sapi Kualitas 2,DKI Jakarta,2026-12-17,146800.0,0.0,0.0,0.1009,0.0007,false
+Daging Sapi Kualitas 2,Gorontalo,2026-12-17,150000.0,0.0,0.0,0.1111,0.0124,false
+Daging Sapi Kualitas 2,Jawa Barat,2026-12-17,148450.0,0.0,0.0,0.1041,0.0031,false
+Daging Sapi Kualitas 2,Jawa Tengah,2026-12-17,144150.0,0.0,0.0,0.172,0.002,false
+Daging Sapi Kualitas 2,Jawa Timur,2026-12-17,136500.0,0.0074,0.0179,0.1612,0.002,false
+Daging Sapi Kualitas 2,Kalimantan Barat,2026-12-17,147900.0,0.0,0.0027,0.0441,0.0074,false
+Daging Sapi Kualitas 2,Kalimantan Selatan,2026-12-17,166250.0,0.0,0.0,0.0446,0.0021,false
+Daging Sapi Kualitas 2,Kalimantan Tengah,2026-12-17,155650.0,0.1308,0.0,0.0163,0.0222,true
+Daging Sapi Kualitas 2,Kalimantan Timur,2026-12-17,167500.0,0.0152,0.0152,0.0635,0.0107,false
+Daging Sapi Kualitas 2,Kalimantan Utara,2026-12-17,134400.0,-0.0033,0.0049,-0.0225,0.0583,false
+Daging Sapi Kualitas 2,Kepulauan Bangka Belitung,2026-12-17,139400.0,0.0,0.0,0.1042,0.0148,false
+Daging Sapi Kualitas 2,Kepulauan Riau,2026-12-17,125000.0,0.0,0.0,0.1364,0.0058,false
+Daging Sapi Kualitas 2,Lampung,2026-12-17,137500.0,0.0,0.0,0.0784,0.0,false
+Daging Sapi Kualitas 2,Maluku,2026-12-17,151250.0,0.0,0.0614,0.0708,0.0126,false
+Daging Sapi Kualitas 2,Nusa Tenggara Barat,2026-12-17,127500.0,0.0047,0.0047,0.1145,0.0053,false
+Daging Sapi Kualitas 2,Nusa Tenggara Timur,2026-12-17,121650.0,0.0279,0.0279,0.0578,0.0035,false
+Daging Sapi Kualitas 2,Papua,2026-12-17,156400.0,0.0,0.0048,0.0296,0.0009,false
+Daging Sapi Kualitas 2,Papua Barat,2026-12-17,170000.0,0.0,0.0303,0.1724,0.0038,false
+Daging Sapi Kualitas 2,Riau,2026-12-17,118350.0,0.0,0.0038,0.0759,0.0274,false
+Daging Sapi Kualitas 2,Semua Provinsi,2026-12-17,145050.0,0.0122,0.0112,0.089,0.003,false
+Daging Sapi Kualitas 2,Sulawesi Barat,2026-12-17,140000.0,0.0,0.0,0.098,0.0023,false
+Daging Sapi Kualitas 2,Sulawesi Selatan,2026-12-17,139250.0,0.0,0.0146,0.0922,0.0026,false
+Daging Sapi Kualitas 2,Sulawesi Tengah,2026-12-17,149400.0,0.0768,0.0,0.0393,0.0178,false
+Daging Sapi Kualitas 2,Sulawesi Tenggara,2026-12-17,136250.0,0.0,0.0,0.0093,0.0035,false
+Daging Sapi Kualitas 2,Sulawesi Utara,2026-12-17,155000.0,0.0,0.0,0.1322,0.001,false
+Daging Sapi Kualitas 2,Sumatera Barat,2026-12-17,156250.0,0.0,0.0,0.0776,0.0,false
+Daging Sapi Kualitas 2,Sumatera Selatan,2026-12-17,143750.0,0.0,0.0,0.0455,0.0022,false
+Daging Sapi Kualitas 2,Sumatera Utara,2026-12-17,133750.0,0.0,0.0,0.1054,0.0036,false
+Gula Pasir Kualitas Premium,Aceh,2026-12-17,21000.0,0.0,0.0,0.0294,0.0034,false
+Gula Pasir Kualitas Premium,Bali,2026-12-17,20150.0,0.0,0.0,0.0661,0.0047,false
+Gula Pasir Kualitas Premium,Banten,2026-12-17,20000.0,0.0,0.0,0.0526,0.0039,false
+Gula Pasir Kualitas Premium,Bengkulu,2026-12-17,20500.0,0.0,0.0,0.0847,0.0027,false
+Gula Pasir Kualitas Premium,DI Yogyakarta,2026-12-17,18900.0,0.0,0.0,0.0356,0.001,false
+Gula Pasir Kualitas Premium,DKI Jakarta,2026-12-17,20550.0,0.0,0.0,0.0593,0.0009,false
+Gula Pasir Kualitas Premium,Gorontalo,2026-12-17,21000.0,0.0,-0.0118,0.05,0.023,false
+Gula Pasir Kualitas Premium,Jambi,2026-12-17,19750.0,0.0,-0.005,0.0618,0.0027,false
+Gula Pasir Kualitas Premium,Jawa Barat,2026-12-17,19950.0,0.0025,0.0101,0.0472,0.0018,false
+Gula Pasir Kualitas Premium,Jawa Tengah,2026-12-17,20100.0,0.0075,0.0281,0.0691,0.0021,false
+Gula Pasir Kualitas Premium,Jawa Timur,2026-12-17,19050.0,0.0026,0.0053,0.0642,0.0017,false
+Gula Pasir Kualitas Premium,Kalimantan Barat,2026-12-17,21100.0,0.0,0.0,0.055,0.0063,false
+Gula Pasir Kualitas Premium,Kalimantan Selatan,2026-12-17,20350.0,0.0,0.0099,0.0175,0.002,false
+Gula Pasir Kualitas Premium,Kalimantan Tengah,2026-12-17,23400.0,0.0,-0.0311,0.0541,0.0065,false
+Gula Pasir Kualitas Premium,Kalimantan Timur,2026-12-17,20750.0,-0.0235,-0.0119,0.056,0.0154,false
+Gula Pasir Kualitas Premium,Kalimantan Utara,2026-12-17,19600.0,0.0,0.0,0.0103,0.0097,false
+Gula Pasir Kualitas Premium,Kepulauan Bangka Belitung,2026-12-17,19900.0,0.0,0.0127,0.0613,0.0053,false
+Gula Pasir Kualitas Premium,Kepulauan Riau,2026-12-17,19100.0,-0.0026,-0.0026,-0.0026,0.0004,false
+Gula Pasir Kualitas Premium,Lampung,2026-12-17,19850.0,0.0051,0.0102,0.0643,0.0018,false
+Gula Pasir Kualitas Premium,Maluku,2026-12-17,23150.0,0.0,0.0,0.0,0.0016,false
+Gula Pasir Kualitas Premium,Maluku Utara,2026-12-17,22000.0,0.0,0.0,0.1579,0.023,false
+Gula Pasir Kualitas Premium,Nusa Tenggara Barat,2026-12-17,19150.0,0.0,0.0,0.0159,0.001,false
+Gula Pasir Kualitas Premium,Nusa Tenggara Timur,2026-12-17,20750.0,0.0048,0.0247,0.0427,0.0019,false
+Gula Pasir Kualitas Premium,Papua,2026-12-17,26750.0,0.0038,0.0019,0.0094,0.0011,false
+Gula Pasir Kualitas Premium,Papua Barat,2026-12-17,23250.0,0.0109,0.0109,0.0449,0.0033,false
+Gula Pasir Kualitas Premium,Riau,2026-12-17,18300.0,-0.0027,-0.0027,0.0281,0.0012,false
+Gula Pasir Kualitas Premium,Semua Provinsi,2026-12-17,20800.0,0.0073,0.0048,0.0505,0.0022,false
+Gula Pasir Kualitas Premium,Sulawesi Barat,2026-12-17,23000.0,0.0,0.0,0.0698,0.0,false
+Gula Pasir Kualitas Premium,Sulawesi Selatan,2026-12-17,21000.0,0.0145,0.0474,0.2317,0.0113,false
+Gula Pasir Kualitas Premium,Sulawesi Tengah,2026-12-17,21650.0,0.1547,0.0,-0.0114,0.0341,true
+Gula Pasir Kualitas Premium,Sulawesi Tenggara,2026-12-17,23750.0,0.0,0.0,0.0626,0.003,false
+Gula Pasir Kualitas Premium,Sulawesi Utara,2026-12-17,17500.0,0.0,0.0,0.0,0.0,false
+Gula Pasir Kualitas Premium,Sumatera Barat,2026-12-17,19900.0,0.0,-0.005,0.0501,0.0023,false
+Gula Pasir Kualitas Premium,Sumatera Selatan,2026-12-17,19400.0,0.0,0.0,0.043,0.0036,false
+Gula Pasir Kualitas Premium,Sumatera Utara,2026-12-17,20900.0,0.0,0.0024,0.0245,0.0031,false
+Gula Pasir Lokal,Aceh,2026-12-17,19850.0,0.0,0.0,0.0643,0.0025,false
+Gula Pasir Lokal,Bali,2026-12-17,18950.0,0.008,0.008,0.086,0.0028,false
+Gula Pasir Lokal,Banten,2026-12-17,19000.0,-0.0052,-0.0052,0.0354,0.0042,false
+Gula Pasir Lokal,Bengkulu,2026-12-17,19250.0,0.0,0.0,0.1063,0.0016,false
+Gula Pasir Lokal,DI Yogyakarta,2026-12-17,19400.0,0.0131,0.0211,0.1412,0.0034,false
+Gula Pasir Lokal,DKI Jakarta,2026-12-17,19700.0,0.0,0.0,0.0535,0.001,false
+Gula Pasir Lokal,Gorontalo,2026-12-17,21250.0,-0.0116,-0.0162,0.1126,0.004,false
+Gula Pasir Lokal,Jambi,2026-12-17,19500.0,0.0,-0.0051,0.0986,0.0034,false
+Gula Pasir Lokal,Jawa Barat,2026-12-17,19500.0,0.0052,0.0104,0.1017,0.0021,false
+Gula Pasir Lokal,Jawa Tengah,2026-12-17,18900.0,0.0027,0.0189,0.115,0.0016,false
+Gula Pasir Lokal,Jawa Timur,2026-12-17,18450.0,0.0082,0.0165,0.1319,0.002,false
+Gula Pasir Lokal,Kalimantan Barat,2026-12-17,19900.0,0.0102,0.0127,0.1275,0.0034,false
+Gula Pasir Lokal,Kalimantan Selatan,2026-12-17,20150.0,0.0126,0.0254,0.158,0.0035,false
+Gula Pasir Lokal,Kalimantan Tengah,2026-12-17,20250.0,0.0,0.0,0.125,0.0058,false
+Gula Pasir Lokal,Kalimantan Timur,2026-12-17,20000.0,-0.0025,0.0,0.0811,0.0064,false
+Gula Pasir Lokal,Kalimantan Utara,2026-12-17,20000.0,0.0,0.0,0.0526,0.0,false
+Gula Pasir Lokal,Kepulauan Bangka Belitung,2026-12-17,19000.0,0.0,0.0133,0.0734,0.0045,false
+Gula Pasir Lokal,Kepulauan Riau,2026-12-17,16150.0,0.0254,0.0254,-0.0718,0.0055,false
+Gula Pasir Lokal,Lampung,2026-12-17,19150.0,0.0,0.0079,0.0912,0.0029,false
+Gula Pasir Lokal,Maluku,2026-12-17,20900.0,0.0,0.0072,0.1452,0.0043,false
+Gula Pasir Lokal,Maluku Utara,2026-12-17,21750.0,0.0116,0.0357,0.061,0.0057,false
+Gula Pasir Lokal,Nusa Tenggara Barat,2026-12-17,19400.0,0.0,0.0,0.1054,0.003,false
+Gula Pasir Lokal,Nusa Tenggara Timur,2026-12-17,19750.0,0.0,0.0077,0.0313,0.0007,false
+Gula Pasir Lokal,Papua,2026-12-17,23000.0,0.0088,0.0314,0.0575,0.0022,false
+Gula Pasir Lokal,Papua Barat,2026-12-17,20900.0,0.0195,0.0195,0.0857,0.0043,false
+Gula Pasir Lokal,Riau,2026-12-17,19450.0,0.0,0.0078,0.0958,0.0038,false
+Gula Pasir Lokal,Semua Provinsi,2026-12-17,19800.0,0.0051,0.0102,0.0879,0.0032,false
+Gula Pasir Lokal,Sulawesi Barat,2026-12-17,19250.0,0.0,0.0,0.0694,0.0074,false
+Gula Pasir Lokal,Sulawesi Selatan,2026-12-17,19500.0,0.013,0.0263,0.1017,0.0029,false
+Gula Pasir Lokal,Sulawesi Tengah,2026-12-17,21250.0,0.0366,0.0119,0.1394,0.0216,false
+Gula Pasir Lokal,Sulawesi Tenggara,2026-12-17,21000.0,0.012,0.0553,0.157,0.0039,false
+Gula Pasir Lokal,Sulawesi Utara,2026-12-17,20750.0,0.0,0.0,0.1433,0.0029,false
+Gula Pasir Lokal,Sumatera Barat,2026-12-17,19400.0,-0.0026,0.0,0.1023,0.0023,false
+Gula Pasir Lokal,Sumatera Selatan,2026-12-17,18750.0,0.0,0.0,0.0446,0.0055,false
+Gula Pasir Lokal,Sumatera Utara,2026-12-17,19900.0,0.0,0.0051,0.0365,0.002,false
+Minyak Goreng Curah,Aceh,2026-12-17,19900.0,0.0,0.0076,0.0205,0.0051,false
+Minyak Goreng Curah,Bali,2026-12-17,21700.0,0.0,-0.0069,0.1157,0.001,false
+Minyak Goreng Curah,Banten,2026-12-17,17850.0,0.0,-0.0083,0.05,0.0057,false
+Minyak Goreng Curah,Bengkulu,2026-12-17,20000.0,0.0,0.0,0.1111,0.0,false
+Minyak Goreng Curah,DI Yogyakarta,2026-12-17,20500.0,0.0123,0.0,0.1389,0.0027,false
+Minyak Goreng Curah,DKI Jakarta,2026-12-17,21950.0,0.0,0.0,0.0786,0.0016,false
+Minyak Goreng Curah,Gorontalo,2026-12-17,21500.0,0.0,-0.0115,0.067,0.0018,false
+Minyak Goreng Curah,Jambi,2026-12-17,20250.0,-0.0074,-0.0122,0.08,0.0011,false
+Minyak Goreng Curah,Jawa Barat,2026-12-17,21150.0,-0.0047,-0.0117,0.0791,0.0018,false
+Minyak Goreng Curah,Jawa Tengah,2026-12-17,20000.0,0.0025,-0.0123,0.0582,0.0018,false
+Minyak Goreng Curah,Jawa Timur,2026-12-17,20950.0,-0.0024,-0.0048,0.0827,0.0025,false
+Minyak Goreng Curah,Kalimantan Barat,2026-12-17,19000.0,0.0,0.0,0.0795,0.0029,false
+Minyak Goreng Curah,Kalimantan Selatan,2026-12-17,18600.0,0.0,0.0,0.072,0.018,false
+Minyak Goreng Curah,Kalimantan Tengah,2026-12-17,18950.0,0.0,0.0,0.128,0.0019,false
+Minyak Goreng Curah,Kalimantan Timur,2026-12-17,21450.0,0.0094,0.0142,0.1143,0.0161,false
+Minyak Goreng Curah,Kalimantan Utara,2026-12-17,19500.0,0.0,-0.025,0.0263,0.0031,false
+Minyak Goreng Curah,Kepulauan Riau,2026-12-17,16000.0,-0.1795,-0.1795,-0.1257,0.0462,true
+Minyak Goreng Curah,Lampung,2026-12-17,21050.0,0.0,-0.0117,0.1227,0.002,false
+Minyak Goreng Curah,Maluku,2026-12-17,16000.0,0.0,0.0,0.0,,false
+Minyak Goreng Curah,Maluku Utara,2026-12-17,24000.0,-0.0769,0.0,0.0435,0.0148,false
+Minyak Goreng Curah,Nusa Tenggara Barat,2026-12-17,22600.0,0.0,-0.0109,0.13,0.0012,false
+Minyak Goreng Curah,Nusa Tenggara Timur,2026-12-17,17000.0,0.0,0.0,-0.0286,0.005,false
+Minyak Goreng Curah,Papua,2026-12-17,23300.0,0.0065,0.013,0.0664,0.0024,false
+Minyak Goreng Curah,Riau,2026-12-17,20650.0,0.0,-0.0236,0.0897,0.0049,false
+Minyak Goreng Curah,Semua Provinsi,2026-12-17,20050.0,-0.0123,-0.0123,0.0665,0.0022,false
+Minyak Goreng Curah,Sulawesi Barat,2026-12-17,19000.0,0.0,-0.0428,0.1014,0.0054,false
+Minyak Goreng Curah,Sulawesi Selatan,2026-12-17,19250.0,-0.0077,-0.0153,0.0694,0.0072,false
+Minyak Goreng Curah,Sulawesi Tengah,2026-12-17,20700.0,0.0,0.1342,0.1829,0.0314,false
+Minyak Goreng Curah,Sulawesi Tenggara,2026-12-17,19000.0,0.0,0.0,0.0857,0.0,false
+Minyak Goreng Curah,Sulawesi Utara,2026-12-17,16800.0,0.0,-0.0059,0.098,0.0014,false
+Minyak Goreng Curah,Sumatera Barat,2026-12-17,19600.0,0.0,-0.02,0.0481,0.0018,false
+Minyak Goreng Curah,Sumatera Selatan,2026-12-17,20900.0,0.0,0.0,0.0121,0.0025,false
+Minyak Goreng Curah,Sumatera Utara,2026-12-17,20400.0,-0.0097,-0.0121,-0.0309,0.0022,false
+Minyak Goreng Kemasan Bermerk 1,Aceh,2026-12-17,24150.0,0.0,0.0,0.0387,0.0032,false
+Minyak Goreng Kemasan Bermerk 1,Bali,2026-12-17,23200.0,0.0,0.0,0.0791,0.0018,false
+Minyak Goreng Kemasan Bermerk 1,Banten,2026-12-17,18750.0,0.019,0.0081,0.0135,0.0054,false
+Minyak Goreng Kemasan Bermerk 1,Bengkulu,2026-12-17,23750.0,-0.0104,-0.0104,0.1283,0.0013,false
+Minyak Goreng Kemasan Bermerk 1,DI Yogyakarta,2026-12-17,24500.0,0.0,0.0208,0.1264,0.0026,false
+Minyak Goreng Kemasan Bermerk 1,DKI Jakarta,2026-12-17,23200.0,0.0,0.0,0.0892,0.0014,false
+Minyak Goreng Kemasan Bermerk 1,Gorontalo,2026-12-17,31450.0,0.0,0.0,0.0864,0.0037,false
+Minyak Goreng Kemasan Bermerk 1,Jambi,2026-12-17,24250.0,-0.0102,-0.0102,0.0899,0.0014,false
+Minyak Goreng Kemasan Bermerk 1,Jawa Barat,2026-12-17,23350.0,0.0,0.0021,0.0736,0.0015,false
+Minyak Goreng Kemasan Bermerk 1,Jawa Tengah,2026-12-17,22950.0,0.0022,0.0022,0.0903,0.0024,false
+Minyak Goreng Kemasan Bermerk 1,Jawa Timur,2026-12-17,22800.0,0.0022,-0.0065,0.078,0.002,false
+Minyak Goreng Kemasan Bermerk 1,Kalimantan Barat,2026-12-17,23950.0,0.0,0.0,0.0837,0.0035,false
+Minyak Goreng Kemasan Bermerk 1,Kalimantan Selatan,2026-12-17,24500.0,0.0,0.0,0.0606,0.0018,false
+Minyak Goreng Kemasan Bermerk 1,Kalimantan Tengah,2026-12-17,26650.0,0.0,0.0,0.1104,0.0062,false
+Minyak Goreng Kemasan Bermerk 1,Kalimantan Timur,2026-12-17,24250.0,-0.0339,-0.0261,0.0778,0.0256,false
+Minyak Goreng Kemasan Bermerk 1,Kalimantan Utara,2026-12-17,24350.0,0.0,0.0,0.1459,0.0028,false
+Minyak Goreng Kemasan Bermerk 1,Kepulauan Bangka Belitung,2026-12-17,21900.0,0.0,0.0,0.1089,0.0015,false
+Minyak Goreng Kemasan Bermerk 1,Kepulauan Riau,2026-12-17,21000.0,-0.0233,-0.0233,0.0396,0.0032,false
+Minyak Goreng Kemasan Bermerk 1,Lampung,2026-12-17,23100.0,0.0,0.0,0.0719,0.0009,false
+Minyak Goreng Kemasan Bermerk 1,Maluku,2026-12-17,26750.0,-0.0056,-0.0147,0.1432,0.0073,false
+Minyak Goreng Kemasan Bermerk 1,Maluku Utara,2026-12-17,26000.0,0.04,-0.0545,0.04,0.0114,false
+Minyak Goreng Kemasan Bermerk 1,Nusa Tenggara Barat,2026-12-17,24950.0,0.0,0.0,0.0754,0.0038,false
+Minyak Goreng Kemasan Bermerk 1,Nusa Tenggara Timur,2026-12-17,24750.0,-0.006,-0.006,0.0465,0.0026,false
+Minyak Goreng Kemasan Bermerk 1,Papua,2026-12-17,30400.0,0.005,0.0116,0.0896,0.0008,false
+Minyak Goreng Kemasan Bermerk 1,Papua Barat,2026-12-17,27400.0,-0.0036,-0.0036,0.0682,0.0026,false
+Minyak Goreng Kemasan Bermerk 1,Riau,2026-12-17,22550.0,-0.0044,-0.011,0.0687,0.0044,false
+Minyak Goreng Kemasan Bermerk 1,Semua Provinsi,2026-12-17,24250.0,-0.0021,-0.0041,0.0778,0.0027,false
+Minyak Goreng Kemasan Bermerk 1,Sulawesi Barat,2026-12-17,23900.0,0.0,-0.0245,0.0324,0.0036,false
+Minyak Goreng Kemasan Bermerk 1,Sulawesi Selatan,2026-12-17,23600.0,0.0021,0.0043,0.0977,0.0022,false
+Minyak Goreng Kemasan Bermerk 1,Sulawesi Tengah,2026-12-17,23750.0,-0.0865,0.0,0.0556,0.0243,false
+Minyak Goreng Kemasan Bermerk 1,Sulawesi Tenggara,2026-12-17,25950.0,0.0019,-0.0152,0.0813,0.0025,false
+Minyak Goreng Kemasan Bermerk 1,Sulawesi Utara,2026-12-17,22700.0,0.0,-0.0216,0.0607,0.0035,false
+Minyak Goreng Kemasan Bermerk 1,Sumatera Barat,2026-12-17,25050.0,0.0,0.0,0.0821,0.0008,false
+Minyak Goreng Kemasan Bermerk 1,Sumatera Selatan,2026-12-17,21500.0,0.0,0.0118,0.0412,0.0034,false
+Minyak Goreng Kemasan Bermerk 1,Sumatera Utara,2026-12-17,22800.0,0.0,0.0,0.0556,0.0025,false
+Minyak Goreng Kemasan Bermerk 2,Aceh,2026-12-17,24400.0,0.0,0.0,0.045,0.0032,false
+Minyak Goreng Kemasan Bermerk 2,Bali,2026-12-17,24300.0,-0.0041,-0.0021,0.1198,0.002,false
+Minyak Goreng Kemasan Bermerk 2,Banten,2026-12-17,23350.0,0.0,-0.0127,0.0542,0.0024,false
+Minyak Goreng Kemasan Bermerk 2,Bengkulu,2026-12-17,23250.0,-0.0106,-0.0106,0.1341,0.0019,false
+Minyak Goreng Kemasan Bermerk 2,DI Yogyakarta,2026-12-17,23750.0,0.0,0.0,0.131,0.0,false
+Minyak Goreng Kemasan Bermerk 2,DKI Jakarta,2026-12-17,23350.0,0.0,0.0,0.1093,0.0008,false
+Minyak Goreng Kemasan Bermerk 2,Gorontalo,2026-12-17,31450.0,0.0,0.0113,0.0697,0.0043,false
+Minyak Goreng Kemasan Bermerk 2,Jambi,2026-12-17,22900.0,-0.0043,-0.0043,0.145,0.0005,false
+Minyak Goreng Kemasan Bermerk 2,Jawa Barat,2026-12-17,22650.0,0.0,0.0022,0.0735,0.0018,false
+Minyak Goreng Kemasan Bermerk 2,Jawa Tengah,2026-12-17,22150.0,0.0,0.0045,0.102,0.0012,false
+Minyak Goreng Kemasan Bermerk 2,Jawa Timur,2026-12-17,22300.0,0.0022,0.0022,0.0799,0.0015,false
+Minyak Goreng Kemasan Bermerk 2,Kalimantan Barat,2026-12-17,23200.0,0.0,0.0,0.0791,0.0066,false
+Minyak Goreng Kemasan Bermerk 2,Kalimantan Selatan,2026-12-17,24500.0,0.0,0.0062,0.0817,0.0013,false
+Minyak Goreng Kemasan Bermerk 2,Kalimantan Tengah,2026-12-17,24650.0,0.0,0.0,0.1079,0.0057,false
+Minyak Goreng Kemasan Bermerk 2,Kalimantan Timur,2026-12-17,24750.0,0.0227,0.0291,0.1786,0.011,false
+Minyak Goreng Kemasan Bermerk 2,Kalimantan Utara,2026-12-17,23450.0,0.0,0.0,0.0984,0.0057,false
+Minyak Goreng Kemasan Bermerk 2,Kepulauan Bangka Belitung,2026-12-17,19250.0,0.0,0.0,0.0876,0.0029,false
+Minyak Goreng Kemasan Bermerk 2,Kepulauan Riau,2026-12-17,21000.0,0.0422,0.0422,0.1444,0.0143,false
+Minyak Goreng Kemasan Bermerk 2,Lampung,2026-12-17,21200.0,-0.007,-0.007,0.1367,0.0018,false
+Minyak Goreng Kemasan Bermerk 2,Maluku,2026-12-17,26250.0,0.0,0.0,0.1339,0.0075,false
+Minyak Goreng Kemasan Bermerk 2,Maluku Utara,2026-12-17,21500.0,0.075,-0.0753,0.0,0.017,false
+Minyak Goreng Kemasan Bermerk 2,Nusa Tenggara Barat,2026-12-17,22550.0,0.0,-0.0044,0.0416,0.0053,false
+Minyak Goreng Kemasan Bermerk 2,Nusa Tenggara Timur,2026-12-17,23700.0,0.0,0.0216,0.0652,0.0027,false
+Minyak Goreng Kemasan Bermerk 2,Papua,2026-12-17,27650.0,0.011,0.0165,0.0864,0.0024,false
+Minyak Goreng Kemasan Bermerk 2,Papua Barat,2026-12-17,23750.0,0.0,0.0,0.0795,0.0039,false
+Minyak Goreng Kemasan Bermerk 2,Riau,2026-12-17,22350.0,0.0205,0.0136,0.1521,0.0069,false
+Minyak Goreng Kemasan Bermerk 2,Semua Provinsi,2026-12-17,23600.0,0.0043,0.0,0.0977,0.003,false
+Minyak Goreng Kemasan Bermerk 2,Sulawesi Barat,2026-12-17,25100.0,0.0,-0.0118,0.0842,0.002,false
+Minyak Goreng Kemasan Bermerk 2,Sulawesi Selatan,2026-12-17,22750.0,0.0066,-0.0087,0.1404,0.003,false
+Minyak Goreng Kemasan Bermerk 2,Sulawesi Tengah,2026-12-17,24900.0,0.0061,0.0,0.1448,0.0023,false
+Minyak Goreng Kemasan Bermerk 2,Sulawesi Tenggara,2026-12-17,25150.0,0.006,0.0,0.1253,0.0021,false
+Minyak Goreng Kemasan Bermerk 2,Sulawesi Utara,2026-12-17,22900.0,0.0,-0.0151,0.109,0.0026,false
+Minyak Goreng Kemasan Bermerk 2,Sumatera Barat,2026-12-17,23100.0,0.0109,-0.0065,0.1407,0.0023,false
+Minyak Goreng Kemasan Bermerk 2,Sumatera Selatan,2026-12-17,21650.0,0.0117,0.0,0.0236,0.0061,false
+Minyak Goreng Kemasan Bermerk 2,Sumatera Utara,2026-12-17,23200.0,0.0,0.0022,0.0357,0.0011,false
+Telur Ayam Ras Segar,Aceh,2026-12-17,29000.0,0.0247,0.0302,-0.1967,0.0047,false
+Telur Ayam Ras Segar,Bali,2026-12-17,28700.0,0.0017,0.0017,-0.0636,0.0022,false
+Telur Ayam Ras Segar,Banten,2026-12-17,29500.0,0.0315,0.1847,-0.0738,0.0115,false
+Telur Ayam Ras Segar,Bengkulu,2026-12-17,27800.0,0.0146,0.053,-0.0825,0.0057,false
+Telur Ayam Ras Segar,DI Yogyakarta,2026-12-17,29400.0,0.0444,0.2124,-0.0516,0.0098,false
+Telur Ayam Ras Segar,DKI Jakarta,2026-12-17,29000.0,0.0545,0.1741,-0.0837,0.0115,false
+Telur Ayam Ras Segar,Gorontalo,2026-12-17,33400.0,0.0341,0.0277,-0.1222,0.0063,false
+Telur Ayam Ras Segar,Jambi,2026-12-17,26650.0,0.0114,0.029,-0.0682,0.0038,false
+Telur Ayam Ras Segar,Jawa Barat,2026-12-17,29250.0,0.0428,0.1842,-0.0685,0.0084,false
+Telur Ayam Ras Segar,Jawa Tengah,2026-12-17,28350.0,0.05,0.1887,-0.0581,0.0068,false
+Telur Ayam Ras Segar,Jawa Timur,2026-12-17,27500.0,0.0397,0.1803,-0.0969,0.0088,false
+Telur Ayam Ras Segar,Kalimantan Barat,2026-12-17,33400.0,0.0167,0.0862,-0.0305,0.0058,false
+Telur Ayam Ras Segar,Kalimantan Selatan,2026-12-17,31250.0,0.054,0.0927,-0.034,0.0059,false
+Telur Ayam Ras Segar,Kalimantan Tengah,2026-12-17,33800.0,0.0242,0.0629,-0.0174,0.0061,false
+Telur Ayam Ras Segar,Kalimantan Timur,2026-12-17,30450.0,0.0235,0.034,-0.0379,0.0272,false
+Telur Ayam Ras Segar,Kalimantan Utara,2026-12-17,30150.0,0.022,0.0308,-0.0973,0.0054,false
+Telur Ayam Ras Segar,Kepulauan Bangka Belitung,2026-12-17,31750.0,0.0,-0.0063,-0.0607,0.0097,false
+Telur Ayam Ras Segar,Kepulauan Riau,2026-12-17,31000.0,0.0333,0.0333,-0.0236,0.0097,false
+Telur Ayam Ras Segar,Lampung,2026-12-17,28100.0,0.0524,0.1041,-0.036,0.0058,false
+Telur Ayam Ras Segar,Maluku,2026-12-17,35600.0,0.0114,0.0114,-0.0273,0.0017,false
+Telur Ayam Ras Segar,Maluku Utara,2026-12-17,40900.0,0.0735,0.0174,0.0555,0.019,false
+Telur Ayam Ras Segar,Nusa Tenggara Barat,2026-12-17,28950.0,-0.0052,0.0194,-0.0508,0.0061,false
+Telur Ayam Ras Segar,Nusa Tenggara Timur,2026-12-17,32300.0,0.0287,0.0369,-0.0665,0.004,false
+Telur Ayam Ras Segar,Papua,2026-12-17,38900.0,0.0429,0.0237,-0.0383,0.004,false
+Telur Ayam Ras Segar,Papua Barat,2026-12-17,35750.0,0.0515,0.0515,-0.0822,0.0052,false
+Telur Ayam Ras Segar,Riau,2026-12-17,28650.0,0.0214,0.0362,-0.1499,0.0061,false
+Telur Ayam Ras Segar,Semua Provinsi,2026-12-17,30550.0,0.0286,0.0534,-0.0714,0.0026,false
+Telur Ayam Ras Segar,Sulawesi Barat,2026-12-17,25400.0,0.018,-0.0912,-0.073,0.0103,false
+Telur Ayam Ras Segar,Sulawesi Selatan,2026-12-17,24900.0,0.0289,0.0418,-0.1139,0.0057,false
+Telur Ayam Ras Segar,Sulawesi Tengah,2026-12-17,29300.0,-0.0425,-0.0217,-0.0915,0.0088,false
+Telur Ayam Ras Segar,Sulawesi Tenggara,2026-12-17,29300.0,0.0335,0.0245,-0.0844,0.0051,false
+Telur Ayam Ras Segar,Sulawesi Utara,2026-12-17,30200.0,0.0,-0.0163,-0.1221,0.0022,false
+Telur Ayam Ras Segar,Sumatera Barat,2026-12-17,29450.0,0.0138,0.0297,-0.05,0.0019,false
+Telur Ayam Ras Segar,Sumatera Selatan,2026-12-17,28050.0,0.009,0.0181,-0.0773,0.006,false
+Telur Ayam Ras Segar,Sumatera Utara,2026-12-17,30400.0,0.0066,0.0116,-0.2145,0.0039,false
