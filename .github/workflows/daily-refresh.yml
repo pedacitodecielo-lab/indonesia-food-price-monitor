@@ -18,6 +18,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      - run: python -m unittest
       # keep downloaded quarters between runs so each run only re-requests the current quarter
       - uses: actions/cache@v4
         with:
@@ -31,6 +32,7 @@ jobs:
       - name: Publish aggregated outputs only
         run: python export_public.py
       - name: Commit if anything changed
+        if: github.ref == 'refs/heads/main'  # a manual run on another branch is a dry run
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

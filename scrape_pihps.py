@@ -34,17 +34,25 @@ PRICE_TYPE = 1  # traditional markets
 
 def get(url, params=None):
     for attempt in range(4):
+        if attempt:
+            print(f"retrying after: {problem}")
+            time.sleep(10 * attempt)
         try:
             r = requests.get(url, params=params, headers=HEADERS, timeout=90)
-        except requests.RequestException:
-            time.sleep(10 * (attempt + 1))
+        except requests.RequestException as e:
+            problem = f"{url}: {e!r}"
             continue
         if r.status_code in (403, 429, 503):
             raise SystemExit(f"HTTP {r.status_code}: the server asks us to stop")
-        r.raise_for_status()
-        time.sleep(2)
-        return r.json()
-    raise RuntimeError(f"unreachable after retries: {url}")
+        if r.status_code < 500:
+            r.raise_for_status()
+            time.sleep(2)
+            try:
+                return r.json()
+            except ValueError:  # PIHPS sometimes answers 200 with a body that is not JSON
+                pass
+        problem = f"{r.url}: HTTP {r.status_code}, {r.headers.get('Content-Type')}, body starts {r.text[:200]!r}"
+    raise RuntimeError(f"no usable response after 4 tries: {problem}")
 
 
 def commodities():
